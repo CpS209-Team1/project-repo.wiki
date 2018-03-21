@@ -5,9 +5,9 @@
 <th>Time</th>
 </tr>
 <tr>
-<td>March</td>
-<td>Hi</td>
-<td>4</td>
+<td>March 20, 2018</td>
+<td>Brainstormed</td>
+<td>5 Minutes</td>
 </tr>
 
 </table>
