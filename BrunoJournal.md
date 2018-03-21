@@ -13,6 +13,3 @@
 </tr>
 
 </table>
-
-# Markdown Test
-* HEAD1
