@@ -12,10 +12,11 @@ Users will begin the game by creating a new username. All player and game state 
 After starting a game, players will spawn in the center of a map where they will have to survive against waves of enemies. Winning is caused by surviving all waves and defeating the final boss.
 #### Controls
 Players can move their character around the map using the _wasd_ keys.
-* _w_ up movement
-* _a_ left movement
-* _s_ down movement
-* _d_ right movement
+* _W_ up movement
+* _A_ left movement
+* _S_ down movement
+* _D_ right movement
+#### Points and Scoring
 
 ## Features
 * C-Level
