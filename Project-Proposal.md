@@ -22,13 +22,13 @@ Players can move their character around the map using the _wasd_ keys.
 * 1 minute = 60 points
 * 30 seconds = 30 points
 * multiplier = 90
-* (1000 * (1/90)) + 100 (completion) = 111 points
+* `(1000 * (1/90)) + 100 (completion) = 111 points`
 
 #### 02:00 minutes
 * 2 minutes = 120 points
 * 0 seconds = 0 points
 * multiplier = 120
-* (1000 * (1/120)) + 100 (completion) = 108 points
+* `(1000 * (1/120)) + 100 (completion) = 108 points`
  
 ## Features
 * C-Level
