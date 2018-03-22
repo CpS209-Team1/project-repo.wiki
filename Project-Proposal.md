@@ -15,6 +15,7 @@ Players can move their character around the map using the _wasd_ keys.
 * _A_ left movement
 * _S_ down movement
 * _D_ right movement
+
 Players can attack by clicking. When a player clicks, either a projectile will fire from the player in the direction of the mouse position or the play will swing a melee weapon in the direction of the mouse position (depending on "class" selection).
 
 ### Points and Scoring (Tentative)
