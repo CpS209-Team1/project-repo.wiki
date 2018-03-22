@@ -43,7 +43,7 @@ multiplier = 90
 multiplier = 120  
 (1000 * (1/120)) + 100 (completion) = 108 points
  
-## Features
+## Scope and Features
 * C-Level
 * B-Level
 * A-Level
