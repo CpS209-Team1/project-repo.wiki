@@ -2,8 +2,10 @@
 You open your eyes.  
 You are disorientated and you don't remember where you are or why you're here.  
 Then a sound.. a rustling in the shadows. Footsteps are approaching. You spot the familiar glint of armor emerge from the darkness.  
-One, two, three and more blades point menacingly in your direction.  
-Now you remember. You're a Knight.
+One, two, three and more blades point menacingly in your direction. But you're not afraid.  
+Now you remember. You're a knight and you know no fear.  
+A blade of light manifests in your hands.  
+A light to push away the darkness.
 
 ## Game Details
 ### First-time Interactions
