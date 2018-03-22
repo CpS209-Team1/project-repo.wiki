@@ -1,4 +1,5 @@
 ## Overview
+### Introduction
 You open your eyes.  
 You are disorientated and you don't remember where you are or why you're here.  
 Then a sound.. a rustling in the shadows.  
@@ -9,7 +10,7 @@ You're a knight and you know no fear.
 A blade of light manifests in your hands, a light amidst the darkness.
 
 ## Game Details
-### First-time Interactions
+### Starting the Game
 Users will begin the game by creating a new username. All player and game state data will be stored under each associated username. After creating a new username, players will be brought to a menu screen where they will select from the following selections:
 * Start Game
 * Help
@@ -33,13 +34,14 @@ Players can attack by clicking. When a player clicks, either a projectile will f
 1 minute = 60 points  
 30 seconds = 30 points  
 multiplier = 90  
-(1000 * (1/90)) + 100 (completion) = 111 points  
+(1000 * (1/90)) + 100 (completion) = 111 points
+ 
 
 #### 02:00 minutes
 2 minutes = 120 points  
 0 seconds = 0 points  
 multiplier = 120  
-(1000 * (1/120)) + 100 (completion) = 108 points  
+(1000 * (1/120)) + 100 (completion) = 108 points
  
 ## Features
 * C-Level
