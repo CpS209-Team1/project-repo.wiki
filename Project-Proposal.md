@@ -18,13 +18,13 @@ Players can move their character around the map using the _wasd_ keys.
 ### Points and Scoring (Tentative)
 5 points will be awarded per enemy defeated to a maximum of 100 completion points. If a player _does not_ complete the dungeon, the points awarded will be the total of all enemies defeated. If a _does_ complete the dungeon, 100 points will be awarded and a multiplier will be applied based on completion time (lower times are awarded more points). An example on point calculation is as follows:
 
-* 01:30 minutes
+#### 01:30 minutes
 * 1 minute = 60 points
 * 30 seconds = 30 points
 * multiplier = 90
 * (1000 * (1/90)) + 100 (completion) = 111 points
 
-* 02:00 minutes
+#### 02:00 minutes
 * 2 minutes = 120 points
 * 0 seconds = 0 points
 * multiplier = 120
