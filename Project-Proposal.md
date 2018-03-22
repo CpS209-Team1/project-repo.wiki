@@ -44,9 +44,23 @@ multiplier = 120
 (1000 * (1/120)) + 100 (completion) = 108 points
  
 ## Scope and Features
-* C-Level
-* B-Level
-* A-Level
-* Bonus
-
+### C-Level
+* All 80 level requirements
+* player/data saving
+* live action gameplay/controls
+* single enemy type (Sentry)
+* basic player attacks
+* final boss round
+* basic sounds and effects
+* minimal art/assets
+### B-Level
+* minimal frame (player/enemy) animations
+* multiple enemy types and behaviors
+### A-Level
+* multiple player attacks/abilities
+* improved art/assets
+### Bonus
+* high frame count animations
+* character customization
+* music
 
