@@ -3,9 +3,9 @@
 ## Gameplay
 
 ## Features
-*C-Level
-*B-Level
-*A-Level
-*Bonus
+* C-Level
+* B-Level
+* A-Level
+* Bonus
 
 
