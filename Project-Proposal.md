@@ -1,5 +1,7 @@
 ## Overview
-You open your eyes. Your feel disorientated and don't remember where you are or why you're here. A sound.. a rustling in the shadows. Footsteps are approaching. You spot the familiar glint of armor emerge from the darkness. One, two, three and more blades point menacingly in your direction. Now you remember. You're a Knight.
+You open your eyes. You are disorientated and you don't remember where you are or why you're here.  
+Then a sound.. a rustling in the shadows. Footsteps are approaching. You spot the familiar glint of armor emerge from the darkness. One, two, three and more blades point menacingly in your direction. Now you remember. You're a Knight.
+
 ## Game Details
 ### First-time Interactions
 Users will begin the game by creating a new username. All player and game state data will be stored under each associated username. After creating a new username, players will be brought to a menu screen where they will select from the following selections:
