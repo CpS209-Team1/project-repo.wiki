@@ -1,5 +1,5 @@
 ## Overview
-
+You open your eyes. Your feel disorientated and don't remember where you are or why you're here. A sound.. a rustling in the shadows. Footsteps are approaching. You spot the familiar glint of armor emerge from the darkness. One, two, three and more blades point menacingly in your direction. Now you remember. You're a Knight.
 ## Game Details
 ### First-time Interactions
 Users will begin the game by creating a new username. All player and game state data will be stored under each associated username. After creating a new username, players will be brought to a menu screen where they will select from the following selections:
@@ -8,7 +8,7 @@ Users will begin the game by creating a new username. All player and game state 
 * Settings
 * Credits
 
-After starting a game, players will spawn in the center of a map where they will have to survive against waves of enemies. Winning is caused by surviving all waves and defeating the final boss.
+After starting a game, players will spawn in the center of a map where they will have to survive against waves of enemies. Winning is caused by surviving through all waves and defeating the final boss.
 ### Controls
 Players can move their character around the map using the _wasd_ keys.
 * _W_ up movement
@@ -19,7 +19,7 @@ Players can move their character around the map using the _wasd_ keys.
 Players can attack by clicking. When a player clicks, either a projectile will fire from the player in the direction of the mouse position or the play will swing a melee weapon in the direction of the mouse position (depending on "class" selection).
 
 ### Points and Scoring (Tentative)
-5 points will be awarded per enemy defeated to a maximum of 100 completion points. If a player _does not_ complete the dungeon, the points awarded will be the total of all enemies defeated. If a _does_ complete the dungeon, 100 points will be awarded and a multiplier will be applied based on completion time (lower times are awarded more points). An example on point calculation is as follows:
+5 points will be awarded per enemy defeated to a maximum of 100 completion points. If a player _does not_ complete the dungeon, the points awarded will be the total of all enemies defeated. If a _does_ complete the dungeon, 100 points will be awarded and a multiplier will be applied based on completion time (lower times are awarded more points). Examples of point calculation is as follows:
 
 #### 01:30 minutes
 * 1 minute = 60 points
