@@ -18,4 +18,10 @@
 <td>2 hours</td>
 </tr>
 
+<tr>
+<td>March 22, 2018</td>
+<td>Edit of Structuring Model/View page</td>
+<td>30 minutes</td>
+</tr>
+
 </table>
