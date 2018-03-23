@@ -28,7 +28,7 @@ Players can move their character around the map using the _wasd_ keys.
 Players can attack by clicking. When a player clicks, either a projectile will fire from the player in the direction of the mouse position or the play will swing a melee weapon in the direction of the mouse position (depending on "class" selection).
 
 ### Points and Scoring (Tentative)
-5 points will be awarded per enemy defeated to a maximum of 100 completion points. If a player _does not_ complete the dungeon, the points awarded will be the total of all enemies defeated. If a _does_ complete the dungeon, 100 points will be awarded and a multiplier will be applied based on completion time (lower times are awarded more points). Examples of point calculation is as follows:
+5 points will be awarded per enemy defeated to a maximum of 100 completion points. If a player _does not_ complete the dungeon, the points awarded will be the total of all enemies defeated. If a player _does_ complete the dungeon, 100 points will be awarded and a multiplier will be applied based on completion time (lower times are awarded more points). Examples of point calculation is as follows:
 
 #### 01:30 minutes
 1 minute = 60 points  
