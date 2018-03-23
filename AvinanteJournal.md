@@ -14,5 +14,9 @@
 <td>Brainstormed</td>
 <td>30 Minutes</td>
 </tr>
-
+<tr>
+<td>March 22, 2018</td>
+<td>Brainstormed</td>
+<td>40 Minutes</td>
+</tr>
 </table>
