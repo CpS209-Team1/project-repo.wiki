@@ -9,7 +9,7 @@ Here are several ideas for classes that may be implemented:
 * Load/Save-state (responsible for (de)serializing game state data)
 ### Gameplay
 * World (contains a list of active entities)
-* GameController (contains aspects such as scoring, time, (re)loading a new world instance)
+* GameController (contains aspects such as scoring, time, (re)loading a new world instance, and determining win/loss conditions)
 * Player (class containing player data)
 * Enemy (parent class for all enemy types)
 
