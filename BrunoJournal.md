@@ -14,7 +14,7 @@
 
 <tr>
 <td>March 21, 2018</td>
-<td>Edit of project proposal wiki page</td>
+<td>Edit of Project Proposal wiki page</td>
 <td>2 hours</td>
 </tr>
 
