@@ -24,4 +24,9 @@
 <td>Added Player Collision Boarder Logic</td>
 <td>15 Minutes</td>
 </tr>
+<tr>
+<td>March 24, 2018</td>
+<td>Added Enemy Logic</td>
+<td>25 Minutes</td>
+</tr>
 </table>
