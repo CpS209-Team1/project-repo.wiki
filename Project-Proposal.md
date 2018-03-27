@@ -2,7 +2,7 @@
 ### Introduction
 You open your eyes.  
 You are disorientated and you don't remember where you are or why you're here.  
-Then a sound... a rustling in the shadows.  
+Then a sound...a rustling in the shadows.  
 Footsteps are approaching. You spot the familiar glint of armor emerge from the darkness.  
 One, two, three, and more blades point menacingly in your direction. But you're not afraid.  
 Now you remember.  
