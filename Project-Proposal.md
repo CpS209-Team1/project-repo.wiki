@@ -7,7 +7,11 @@ Footsteps are approaching. You spot the familiar glint of armor emerge from the 
 One, two, three, and more blades point menacingly in your direction.
 A blade of light manifests in your hands.
 Now you remember.  
-You're a knight and you know no fear.  
+You're a knight and you know no fear.
+
+### Game Concept
+**Silent Knight** is a top-down, dungeon style survival game. Your goal is to fight your way through 5 waves of enemies and defeat the final boss at the end of each dungeon as fast as possible. You can control your character to move around the map and can attack enemies. Your health, however, is limited so you must attack and evade in order to survive. Make it through 5 waves of enemies and you'll be faced with the final boss. This enemy will be much more powerful and will require skill in order to defeat.
+![Image](https://github.com/CpS209-Team1/project-repo/blob/master/temp/sketch.JPG)
 
 ## Game Details
 ### Starting the Game
@@ -27,10 +31,13 @@ Players can move their character around the map using the _wasd_ keys.
 
 Players can attack by clicking. When a player clicks, either a projectile will fire from the player in the direction of the mouse position or the play will swing a melee weapon in the direction of the mouse position, depending on "class" selection (e.g, wizard, knight, archer, or rogue).
 
-### Points and Scoring (Tentative)
-5 points will be awarded per enemy defeated to a maximum of 100 completion points. If a player _does not_ complete the dungeon (he doesn't get to or defeat the final level), the points awarded will be the total of all enemies defeated. If a player _does_ complete the dungeon, 100 points will be awarded and a multiplier will be applied based on completion time (lower times are awarded more points). Point calculation if a player completes the dungeon is as follows:
+### Points and Scoring
+Points will be awarded per enemy defeated to a maximum of 100 completion points. If a player _does not_ complete the dungeon (he doesn't defeat the final level), the points awarded will be the total of all enemies defeated. If a player _does_ complete the dungeon, a multiplier will be applied based on completion time (lower times are awarded more points). Point calculation if a player completes the dungeon is as follows:
 
 (1000 * (1/numberOfSeconds)) + 100 (completion) = total points
+
+### Levels (Dungeons)
+As the player completes each dungeon, he may continue further to progressively harder dungeons. Dungeon difficulty will be increased by increasing enemy health, attack, and variety.
   
 ## Scope and Features
 ### C-Level
