@@ -6,12 +6,33 @@
 </tr>
 <tr>
 <td>3/20/18</td>
-<td>Initial meeting</td>
-<td>30 minutes</td>
+<td>
+Initial meeting</td>
+<td>28 minutes</td>
 </tr>
 <tr>
 <td>3/22/18</td>
 <td>Getting familiar with work done by teammates.</td>
-<td>1.5 hours</td>
+<td>1 hr 26 minutes</td>
+</tr>
+<tr>
+<td>3/23/18</td>
+<td>Getting familiar with work done by teammates.</td>
+<td>7 minutes</td>
+</tr>
+<tr>
+<td>3/24/18</td>
+<td>Getting familiar with work done by teammates.</td>
+<td>1 hour 10 minutes</td>
+</tr>
+<tr>
+<td>3/27/18</td>
+<td>Working on the Proposal in lab</td>
+<td>47 minutes</td>
+</tr>
+<tr>
+<td>3/27/18</td>
+<td>Finalizing proposal</td>
+<td>25 minutes</td>
 </tr>
 </table>
