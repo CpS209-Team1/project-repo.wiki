@@ -50,17 +50,18 @@ Players can attack by clicking. When a player clicks, either a projectile will f
 * has a help screen explaining to the user how to play
 * player/data saving
 * live action gameplay/controls
-* single enemy type (Sentry)
+* uses good object-oriented patterns and techniques (e.g., Model View separation)
+* single enemy type
 * basic player attacks
 * final boss round
 * minimal art/assets
-* uses good object-oriented patterns and techniques (e.g., Model View separation)
 
 ### B-Level
-* minimal frame (player/enemy) animations
+* minimal animations
 * multiple enemy types and behaviors
 
 ### A-Level
+* Easter eggs
 * multiple player attacks/abilities
 * improved art/assets
 
