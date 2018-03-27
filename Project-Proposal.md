@@ -10,7 +10,7 @@ Now you remember.
 You're a knight and you know no fear.
 
 ### Game Concept
-**Silent Knight** is a top-down, dungeon style survival game. Your goal is to fight your way through 5 waves of enemies and defeat the final boss at the end of each dungeon as fast as possible. You can control your character to move around the map and can attack enemies. Your health, however, is limited so you must attack and evade in order to survive. Make it through 5 waves of enemies and you'll be faced with the final boss. This enemy will be much more powerful and will take significantly more skill to defeat.
+**Silent Knight** is a top-down, dungeon style survival game. Your goal is to fight your way through five waves of enemies and defeat the final boss at the end of each dungeon as fast as possible. You can control your character to move around the map and can attack enemies. Your health, however, is limited so you must attack and evade in order to survive. Make it through five waves of enemies and you'll be faced with the final boss. This enemy will be much more powerful and will take significantly more skill to defeat.
 ![Image](https://github.com/CpS209-Team1/project-repo/blob/master/temp/sketch.JPG)
 
 ## Game Details
@@ -29,7 +29,7 @@ Players can move their character around the map using the _wasd_ keys.
 * _S_ down movement
 * _D_ right movement
 
-Players can attack by clicking. When a player clicks, either a projectile will fire from the player in the direction of the mouse position or the play will swing a melee weapon in the direction of the mouse position, depending on "class" selection (e.g, wizard, knight, archer, or rogue).
+Players can attack by clicking. When a player clicks, either a projectile will fire from the player in the direction of the mouse position or the play will swing a melee weapon in the direction of the mouse position, depending on "class" selection (e.g, knight, archer, or rogue).
 
 ### Points and Scoring
 Points will be awarded per enemy defeated to a maximum of 100 completion points. If a player _does not_ complete the dungeon (he doesn't defeat the final level), the points awarded will be the total of all enemies defeated. If a player _does_ complete the dungeon, a multiplier will be applied based on completion time (lower times are awarded more points). Point calculation if a player completes the dungeon is as follows:
@@ -68,7 +68,6 @@ As the player completes each dungeon, he may continue further to progressively h
 * multiple enemy types and behaviors
 
 ### A-Level
-* Easter eggs
 * multiple player attacks/abilities
 * improved art/assets
 
