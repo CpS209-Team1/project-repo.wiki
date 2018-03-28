@@ -35,4 +35,9 @@ Initial meeting</td>
 <td>Finalizing proposal</td>
 <td>25 minutes</td>
 </tr>
+<tr>
+<td>3/28/18</td>
+<td>Working on design for High Scores</td>
+<td>36 minutes</td>
+</tr>
 </table>
