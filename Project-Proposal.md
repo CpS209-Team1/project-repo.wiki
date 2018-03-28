@@ -40,40 +40,22 @@ Points will be awarded per enemy defeated to a maximum of 100 completion points.
 As the player completes each dungeon, he may continue further to progressively harder dungeons. Dungeon difficulty will be increased by increasing enemy health, attack, and variety.
   
 ## Scope and Features
-### C-Level
-* runs on a Windows 10 platform
-* has a GUI interface built using C#
-* has a title screen that 
-   * shows the game title, 
-   * allows the user to 
-      * select different level 
-      * start game
-      * navigate to the about, help, or high score screens
-* has multiple levels of difficulty
-* allows user to select difficulty level
-* has basic sounds and effects
-* has a cheat mode
-* works on a 1440 x 900 display
-* has a help screen explaining to the user how to play
-* player/data saving
-* live action gameplay/controls
-* uses good object-oriented patterns and techniques (e.g., Model View separation)
-* single enemy type
-* basic player attacks
-* final boss round
-* minimal art/assets
-
 ### B-Level
-* minimal animations
-* multiple enemy types and behaviors
-
+*    has a title screen 
+*    has an about screen 
+*    has a high score screen 
+*    allows user to select difficulty level
+*    has basic sounds and effects
+*    has a cheat mode
+*    has a help screen explaining to the user how to play
+*    player/data saving/loading
+*    live action gameplay/controls
+*    single enemy type
+*    basic player attacks
 ### A-Level
-* multiple player attacks/abilities
-* improved art/assets
-
+*    multiple enemy types and behaviors
+*    multiple player attacks/abilities
 ### Bonus
-* Easter eggs
-* high frame count animations
-* character customization
-* music
-
+*    Easter eggs
+*    character customization
+*    final boss round
