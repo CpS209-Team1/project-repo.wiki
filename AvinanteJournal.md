@@ -39,4 +39,9 @@
 <td>Worked on Game Specs</td>
 <td>38 Minutes</td>
 </tr>
+<tr>
+<td><b>TOTAL HOURS</b></td>
+<td></td>
+<td>3.3 Hours</td>
+</tr>
 </table>
