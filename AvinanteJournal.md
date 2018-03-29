@@ -29,4 +29,14 @@
 <td>Added Enemy Logic</td>
 <td>25 Minutes</td>
 </tr>
+<tr>
+<td>March 27, 2018</td>
+<td>Team Conference</td>
+<td>47 Minutes</td>
+</tr>
+<tr>
+<td>March 28, 2018</td>
+<td>Worked on Game Specs</td>
+<td>38 Minutes</td>
+</tr>
 </table>
