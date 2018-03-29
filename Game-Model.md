@@ -2,6 +2,11 @@
 
 ### GameController
 
+* Variables
+  * Player Player = new Player()
+
+
+
 ### Player
 
 ### Enemy
