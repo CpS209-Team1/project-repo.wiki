@@ -1,3 +1,30 @@
 # Project Overview
 
-Silent Knight is a top-down, dungeon style survival game. Your goal is to fight your way through five waves of enemies and defeat the final boss at the end of each dungeon as fast as possible. You can control your character to move around the map and can attack enemies. Your health, however, is limited so you must attack and evade in order to survive. Make it through five waves of enemies and you'll be faced with the final boss. This enemy will be much more powerful and will take more effort to defeat. 
+**Silent Knight** is a top-down, dungeon style survival game. Your goal is to fight your way through five waves of enemies and defeat the final boss at the end of each dungeon as fast as possible. You can control your character to move around the map and can attack enemies. Your health, however, is limited so you must attack and evade in order to survive. Make it through five waves of enemies and you'll be faced with the final boss. This enemy will be much more powerful and will take more effort to defeat. 
+
+
+## Characters
+
+**Knight**: The player is the protagonist in **Silent Knight**. The knight awakens in the dungeon unaware of his whereabouts. The knight then remembers that he is a man of dignity and courage. He wields a strong and powerful sword which he uses to slay his enemies.
+
+**Skeletons**: The skeletons are the antagonists in **Silent Knight**. The skeletons are the poor undead souls of those previous knights who failed to escape the dungeon alive. The skeletons make it their mission to stop the knight from escaping the dungeon since the skeletons in their previous life were unsuccessful in escaping. The skeletons attack the player with melee weapons (bones, sticks, rocks).
+
+
+## Story
+
+You open your eyes.
+You are disorientated and you don't remember where you are or why you're here.
+Then a sound...a rustling in the shadows.
+Footsteps are approaching. You spot the familiar glint of armor emerge from the darkness.
+One, two, three, and more blades point menacingly in your direction. A blade of light manifests in your hands. Now you remember.
+You're a knight and you know no fear.
+
+
+## Theme
+
+Probably better if Michael wrote this part
+
+
+## Story Progression
+
+The game starts off with the player awakening in the dungeon. They then see a sword and suddenly skeletons start to appear. The user will have a quick tutorial and then he will be thrown into the action. 
