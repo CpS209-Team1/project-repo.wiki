@@ -43,7 +43,7 @@ Initial meeting</td>
 <tr>
 <td> </td>
 <td> </td>
-<td> s</td>
+<td> </td>
 </tr>
 <tr>
 <td>TOTAL TIME</td>
