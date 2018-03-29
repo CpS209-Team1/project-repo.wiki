@@ -35,5 +35,5 @@ Once the player has defeated the final boss, the game is over and the score will
 
 ### Goal
 
-**Overall**: Escape the dungeon by defeating the final boss.
+**Overall**: Escape the dungeon by defeating the final boss.  
 **Gameplay**: Defeat enemies and advance to the next level.
