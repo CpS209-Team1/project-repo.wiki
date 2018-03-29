@@ -40,6 +40,11 @@
 <td>38 Minutes</td>
 </tr>
 <tr>
+<td>March 29, 2018</td>
+<td>Worked on Game Specs</td>
+<td>15 Minutes</td>
+</tr>
+<tr>
 <td></td>
 <td></td>
 <td></td>
