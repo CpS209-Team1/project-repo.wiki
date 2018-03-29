@@ -28,3 +28,7 @@ Probably better if Michael wrote this part
 ## Story Progression
 
 The game starts off with the player awakening in the dungeon. They then see a sword and suddenly skeletons start to appear. The user will have a quick tutorial and then he will be thrown into the action. 
+
+The player will play through 5 waves of enemies, each wave getting progressively harder, until the player is confronted by the final boss.
+
+Once the player has defeated the final boss, the game is over and the score will be calculated accordingly.
