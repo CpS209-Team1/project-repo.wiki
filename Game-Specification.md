@@ -37,3 +37,69 @@ Once the player has defeated the final boss, the game is over and the score will
 
 **Overall**: Escape the dungeon by defeating the final boss.  
 **Gameplay**: Defeat enemies and advance to the next level.
+
+
+## Gameplay
+
+### User Skills
+
+* Click on Enemies
+* Dodge Enemy Attacks
+
+
+### Game Mechanics
+
+* ???
+
+
+### Progression and Challenge
+
+Enemies will progressively get harder every wave. Their difficulty will be calculated by the following:  
+
+enemyHealth + 5 = newHealth
+
+The player will encounter a boss at the end of each dungeon.
+
+
+### Art Style
+
+Silent Knight is a pixel top down game. There will be custom made 2d pixel sprites. The design should resemble [Hazelnut Bastille](https://www.aloftstudio.com/hazelnutbastille)
+
+
+### Sounds
+
+* Player Walking
+* Skeleton Bones
+* Sword Swoosh
+
+
+## Technical Description
+
+The game will be a Windows PC based game with a custom game engine.
+
+
+### Demographics
+
+* **Age**: Everyone  
+* **Sex**: Male and Female  
+
+
+### Localization
+
+English
+
+
+### Planned Implementations
+
+* Multiple Player Classes
+* has a title screen
+* has an about screen
+* has a high score screen
+* allows user to select difficulty level
+* has basic sounds and effects
+* has a cheat mode
+* has a help screen explaining to the user how to play
+* player/data saving/loading
+* live action gameplay/controls
+* single enemy type
+* basic player attacks
