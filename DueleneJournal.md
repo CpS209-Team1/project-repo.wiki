@@ -46,7 +46,7 @@ Initial meeting</td>
 <td> </td>
 </tr>
 <tr>
-<td>**TOTAL TIME**</td>
+<td><b>TOTAL TIME</b></td>
 <td> </td>
 <td>5 hours 11 minutes</td>
 </tr>
