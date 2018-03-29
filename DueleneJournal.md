@@ -38,6 +38,16 @@ Initial meeting</td>
 <tr>
 <td>3/28/18</td>
 <td>Working on design for High Scores</td>
-<td>36 minutes</td>
+<td>48 minutes</td>
+</tr>
+<tr>
+<td> </td>
+<td> </td>
+<td> s</td>
+</tr>
+<tr>
+<td>TOTAL TIME</td>
+<td> </td>
+<td>5 hours 11 minutes</td>
 </tr>
 </table>
