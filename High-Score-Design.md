@@ -1,1 +1,1 @@
-// Link to High Score Class
+[High Score Design](https://github.com/CpS209-Team1/project-repo/wiki/High-Score-Design)
