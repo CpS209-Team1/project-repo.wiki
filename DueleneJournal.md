@@ -41,6 +41,16 @@ Initial meeting</td>
 <td>48 minutes</td>
 </tr>
 <tr>
+<td>3/29/18</td>
+<td>Working on design for High Scores</td>
+<td>3 hours</td>
+</tr>
+<tr>
+<td>3/30/18</td>
+<td>Working on design for High Scores</td>
+<td>52 minutes</td>
+</tr>
+<tr>
 <td> </td>
 <td> </td>
 <td> </td>
@@ -48,6 +58,6 @@ Initial meeting</td>
 <tr>
 <td><b>TOTAL TIME</b></td>
 <td> </td>
-<td>5 hours 11 minutes</td>
+<td>9 hours 3 minutes</td>
 </tr>
 </table>
