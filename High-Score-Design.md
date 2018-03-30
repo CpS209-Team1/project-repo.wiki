@@ -1,1 +1,1 @@
-[High Score Design](https://github.com/CpS209-Team1/project-repo/blob/master/HighScore.cs)
+![High Scores screen](https://github.com/CpS209-Team1/project-repo/blob/master/002.jpg)[High Score Design](https://github.com/CpS209-Team1/project-repo/blob/master/HighScore.cs)
