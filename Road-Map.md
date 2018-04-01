@@ -88,6 +88,7 @@
 
 ## Beta (April 16, 2018)
 <table>
+
 <tr>
 <th>Feature</th>
 <th>Type</th>
@@ -96,42 +97,43 @@
 </tr>
 
 <tr>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
+<td>Enemy Spawning</td>
+<td>Optional</td>
+<td>Avinante</td>
+<td>In Progress</td>
 </tr>
 
 <tr>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
+<td>Enemy Tracking</td>
+<td>Optional</td>
+<td>Avinante</td>
+<td>In Progress</td>
+</tr>
+
+<tr>
+<td>Player/Entity Health</td>
+<td>Optional</td>
+<td>Avinante</td>
+<td>In Progress</td>
+</tr>
+
+<tr>
+<td>Multiple Enemy Types/Behaviors</td>
+<td>Optional</td>
+<td>Avinante / Bruno</td>
+<td>Not Started</td>
 </tr>
 
 </table>
 
 ## Release Candidate (April 23, 2018)
 <table>
+
 <tr>
 <th>Feature</th>
 <th>Type</th>
 <th>Developer(s)</th>
 <th>Status</th>
-</tr>
-
-<tr>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-
-<tr>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
 </tr>
 
 </table>
