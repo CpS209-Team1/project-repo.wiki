@@ -8,17 +8,80 @@
 </tr>
 
 <tr>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
+<td>Title Screen</td>
+<td>Required</td>
+<td>Olsen / Bruno</td>
+<td>Not Started</td>
 </tr>
 
 <tr>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
+<td>Help Screen</td>
+<td>Required</td>
+<td>Olsen / Bruno</td>
+<td>Not Started</td>
+</tr>
+
+<tr>
+<td>About Screen</td>
+<td>Required</td>
+<td>Olsen / Bruno</td>
+<td>Not Started</td>
+</tr>
+
+<tr>
+<td>High Score Screen</td>
+<td>Required</td>
+<td>Olsen</td>
+<td>In Progress</td>
+</tr>
+
+<tr>
+<td>Live Action Gameplay/Controls</td>
+<td>Required</td>
+<td>Avinante / Bruno</td>
+<td>In Progress</td>
+</tr>
+
+<tr>
+<td>Basic Enemy Type</td>
+<td>Required</td>
+<td>Avinante</td>
+<td>In Progress</td>
+</tr>
+
+<tr>
+<td>Basic Player Attacs</td>
+<td>Required</td>
+<td>Avinante</td>
+<td>In Progress</td>
+</tr>
+
+<tr>
+<td>Data Save/Load</td>
+<td>Required</td>
+<td>Bruno</td>
+<td>In Progress</td>
+</tr>
+
+<tr>
+<td>Difficulty Selection</td>
+<td>Required</td>
+<td>Avinante</td>
+<td>Not Started</td>
+</tr>
+
+<tr>
+<td>Cheat Mode</td>
+<td>Required</td>
+<td>Avinante</td>
+<td>Not Started</td>
+</tr>
+
+<tr>
+<td>Basic Sound Effects</td>
+<td>Required</td>
+<td>Olsen / Bruno</td>
+<td>Not Started</td>
 </tr>
 
 </table>
