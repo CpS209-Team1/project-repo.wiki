@@ -10,28 +10,28 @@
 <tr>
 <td>Title Screen</td>
 <td>Required</td>
-<td>Olsen / Bruno</td>
+<td>Olson / Bruno</td>
 <td>Not Started</td>
 </tr>
 
 <tr>
 <td>Help Screen</td>
 <td>Required</td>
-<td>Olsen / Bruno</td>
+<td>Olson / Bruno</td>
 <td>Not Started</td>
 </tr>
 
 <tr>
 <td>About Screen</td>
 <td>Required</td>
-<td>Olsen / Bruno</td>
+<td>Olson / Bruno</td>
 <td>Not Started</td>
 </tr>
 
 <tr>
 <td>High Score Screen</td>
 <td>Required</td>
-<td>Olsen</td>
+<td>Olson</td>
 <td>In Progress</td>
 </tr>
 
@@ -80,7 +80,7 @@
 <tr>
 <td>Basic Sound Effects</td>
 <td>Required</td>
-<td>Olsen / Bruno</td>
+<td>Olson / Bruno</td>
 <td>Not Started</td>
 </tr>
 
