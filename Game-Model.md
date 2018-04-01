@@ -13,7 +13,7 @@ This class is for creating new enemies
 * Inheritance
   * Command
 * Variables
-  * enemy
+  * `enemy`
     * Datatype: Enemy
     * This variable is used to create a new `Enemy` and add it to the `Entities` list
 * Methods
@@ -27,7 +27,7 @@ This class is for removing defeated enemies from the game
 * Inheritance
   * Command
 * Variables
-  * enemy
+  * `enemy`
     * Datatype: Enemy
     * This variable is used to remove the selected `enemy` from the `Entities` list
 * Methods
@@ -41,19 +41,19 @@ This class is for removing defeated enemies from the game
 ### Enemy - Abstract Class
 This class is for spawning using polymorphism
 * Variables
-  * Health
+  * `Health`
     * Datatype: int
     * This variable is used to store the enemy's health
-  * Id
+  * `Id`
     * Datatype: int
     * This variable is used to keep track of entities
-  * EnemyLoc
+  * `EnemyLoc`
     * Datatype: Location
     * This variable keeps track of the enemy's location (x and y)
-  * Image
+  * `Image`
     * Datatype: string
     * This variable sets the enemy's image
-  * nextId
+  * `nextId`
     * static
     * Datatype: int
     * This method increments the id count 
@@ -108,20 +108,20 @@ Controls game's main functions.
 ### struct Location
 Keeps track of player and entity locations
 * Variables
-  * X
+  * `X`
     * Datatype: int
     * Player / entity's X coordinate
-  * Y
+  * `Y`
     * Datatype: int
     * Player / entity's Y coordinate
 
 ### Player
 Keeps track of player stats. Singleton
 * Variables
-  * Health
+  * `Health`
     * Datatype: int
     * Keeps track of player health
-  * PlayerLoc
+  * `PlayerLoc`
     * Datatype: Location
     * Keeps track of player's x and y coordinates
 * Methods
@@ -147,7 +147,7 @@ Controls enemy spawns
 ### World
 Keeps track of world entities
 * Variables 
-  * Entities
+  * `Entities`
     * Datatype: List<`Enemy`>
     * Keeps track of enemies in the game
 * Methods
