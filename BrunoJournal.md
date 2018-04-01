@@ -32,8 +32,8 @@
 
 <tr>
 <td>March 31, 2018</td>
-<td>Working on serialization unit tests</td>
-<td>1.5 hours</td>
+<td>Working on serialization unit tests and edits to design wiki </td>
+<td>2 hours</td>
 </tr>
 
 </table>
