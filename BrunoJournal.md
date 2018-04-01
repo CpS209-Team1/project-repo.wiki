@@ -24,4 +24,16 @@
 <td>30 minutes</td>
 </tr>
 
+<tr>
+<td>March 30, 2018</td>
+<td>Working on serialization code</td>
+<td>1.5 hours</td>
+</tr>
+
+<tr>
+<td>March 31, 2018</td>
+<td>Working on serialization unit tests</td>
+<td>1.5 hours</td>
+</tr>
+
 </table>
