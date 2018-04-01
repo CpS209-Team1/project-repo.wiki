@@ -50,7 +50,7 @@
 </tr>
 
 <tr>
-<td>Basic Player Attacs</td>
+<td>Basic Player Attacks</td>
 <td>Required</td>
 <td>Avinante</td>
 <td>In Progress</td>
