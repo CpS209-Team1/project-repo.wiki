@@ -55,6 +55,11 @@
 <td>30 Minutes</td>
 </tr>
 <tr>
+<td>March 31, 2018</td>
+<td>Worked on Game Engine, Road Map, and Game Model</td>
+<td>2 Hours and 2 Minutes</td>
+</tr>
+<tr>
 <td></td>
 <td></td>
 <td></td>
