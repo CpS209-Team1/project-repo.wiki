@@ -32,6 +32,8 @@ This class is for removing defeated enemies from the game
     * This variable is used to remove the selected `enemy` from the `Entities` list
 * Methods
   * DoKill
+    * Parameters
+      * id (int)
     * This method sets enemy to the selected `id`
   * Execute
     * This method removes `enemy` from `Entities` at the selected index
@@ -66,11 +68,15 @@ This class is for spawning using polymorphism
     * Used for polymorphism
   * RemoveEnemyHealth
     * abstract
-    * Removes enemy health
+    * Parameters
+      * amount (int)
+    * Removes `amount` from enemy health
     * Used for polymorphism
   * AddEnemyHealth
     * abstract
-    * Adds enemy health
+    * Parameters
+      * amount (int)
+    * Adds `amount` to enemy health
     * Used for polymorphism
 
 ### Skeleton
@@ -88,6 +94,9 @@ Controls game's main functions.
   * None
 * Methods
   * ComputePlayerMove
+    * Parameters
+      * x (double)
+      * y (double)
     * Updates the player's location
   * MoveEnemies
     * Calls Enemy's `DoMove` method
