@@ -124,6 +124,20 @@
 <td>Not Started</td>
 </tr>
 
+<tr>
+<td>Multiple Player Attacks/Abilities</td>
+<td>Optional</td>
+<td>Avinante / Bruno</td>
+<td>Not Started</td>
+</tr>
+
+<tr>
+<td>Art/Assets</td>
+<td>Optional</td>
+<td>All</td>
+<td>In Progress</td>
+</tr>
+
 </table>
 
 ## Release Candidate (April 23, 2018)
@@ -134,6 +148,27 @@
 <th>Type</th>
 <th>Developer(s)</th>
 <th>Status</th>
+</tr>
+
+<tr>
+<td>Easter Eggs</td>
+<td>Optional</td>
+<td>All</td>
+<td>Not Started</td>
+</tr>
+
+<tr>
+<td>Character Customizations</td>
+<td>Optional</td>
+<td>All</td>
+<td>Not Started</td>
+</tr>
+
+<tr>
+<td>Final Boss Round</td>
+<td>Optional</td>
+<td>All</td>
+<td>Not Started</td>
 </tr>
 
 </table>
