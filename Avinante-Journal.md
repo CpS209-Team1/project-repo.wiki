@@ -67,6 +67,6 @@
 <tr>
 <td><b>TOTAL HOURS</b></td>
 <td></td>
-<td>6 Hours 35 Minutes</td>
+<td>6 Hours and 35 Minutes</td>
 </tr>
 </table>
