@@ -33,7 +33,7 @@ This class is for removing defeated enemies from the game
 * Methods
   * DoKill
     * Parameters
-      * id (int)
+      * `id` (int)
     * This method sets enemy to the selected `id`
   * Execute
     * This method removes `enemy` from `Entities` at the selected index
@@ -69,13 +69,13 @@ This class is for spawning using polymorphism
   * RemoveEnemyHealth
     * abstract
     * Parameters
-      * amount (int)
+      * `amount` (int)
     * Removes `amount` from enemy health
     * Used for polymorphism
   * AddEnemyHealth
     * abstract
     * Parameters
-      * amount (int)
+      * `amount` (int)
     * Adds `amount` to enemy health
     * Used for polymorphism
 
@@ -95,8 +95,8 @@ Controls game's main functions.
 * Methods
   * ComputePlayerMove
     * Parameters
-      * x (double)
-      * y (double)
+      * `x` (double)
+      * `y` (double)
     * Updates the player's location
   * MoveEnemies
     * Calls Enemy's `DoMove` method
@@ -127,11 +127,11 @@ Keeps track of player stats. Singleton
 * Methods
   * RemovePlayerHealth
     * Parameters
-      * amount (int)
+      * `amount` (int)
     * Removes `amount` from player's health
   * AddPlayerHealth
     * Parameters
-      * amount (int)
+      * `amount` (int)
     * Adds `amount` to player's health
 
 ### Spawn
@@ -141,7 +141,7 @@ Controls enemy spawns
 * Methods
   * DoSpawn
     * Parameters
-      * enemyCount (int)
+      * `enemyCount` (int)
     * Spawns `enemyCount` enemies
 
 ### World
@@ -155,11 +155,11 @@ Keeps track of world entities
     * Adds `Enemy` to `Entities`
   * RemoveEntity
     * Parameters
-      * id (int)
+      * `id` (int)
     * Removes `Enemy` by `id` from List
   * GetEntityByID
     * Return Type: `Enemy`
     * Parameters
-      * id (int)
+      * `id` (int)
     * Gets `Enemy` from `Entities` by `id`
    
