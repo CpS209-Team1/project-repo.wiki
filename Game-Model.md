@@ -83,9 +83,43 @@ Creates a skeleton entity.
   * Inherited from Enemy
 
 ### GameController
+Controls game's main functions.
+* Variables
+  * None
+* Methods
+  * ComputePlayerMove
+    * Updates the player's location
+  * MoveEnemies
+    * Calls Enemy's `DoMove` method
+  * ComputePlayerAttack
+    * Calculates the enemy's attack to see if attack was successful
+  * ComputeEnemyAttack
+    * Calculates the enemy's attack to see if attack was successful
 
+### struct Location
+Keeps track of player and entity locations
+* Variables
+  * X
+    * Player / entity's X coordinate
+  * Y
+    * Player / entity's Y coordinate
 
 ### Player
+Keeps track of player stats. Singleton
+* Variables
+  * Health
+    * Keeps track of player health
+  * PlayerLoc
+    * Keeps track of player's x and y coordinates
+* Methods
+  * RemovePlayerHealth
+    * Parameters
+      * amount 
+    * Removes `amount` from player's health
+  * AddPlayerHealth
+    * Parameters
+      * amount 
+    * Adds `amount` to player's health
 
 ### Spawn
 
