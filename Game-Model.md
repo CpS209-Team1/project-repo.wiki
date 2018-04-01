@@ -100,27 +100,57 @@ Controls game's main functions.
 Keeps track of player and entity locations
 * Variables
   * X
+    * Datatype: int
     * Player / entity's X coordinate
   * Y
+    * Datatype: int
     * Player / entity's Y coordinate
 
 ### Player
 Keeps track of player stats. Singleton
 * Variables
   * Health
+    * Datatype: int
     * Keeps track of player health
   * PlayerLoc
+    * Datatype: Location
     * Keeps track of player's x and y coordinates
 * Methods
   * RemovePlayerHealth
     * Parameters
-      * amount 
+      * amount (int)
     * Removes `amount` from player's health
   * AddPlayerHealth
     * Parameters
-      * amount 
+      * amount (int)
     * Adds `amount` to player's health
 
 ### Spawn
+Controls enemy spawns
+* Variables
+  * None
+* Methods
+  * DoSpawn
+    * Parameters
+      * enemyCount (int)
+    * Spawns `enemyCount` enemies
 
 ### World
+Keeps track of world entities
+* Variables 
+  * Entities
+    * Datatype: List<`Enemy`>
+    * Keeps track of enemies in the game
+* Methods
+  * AddEntity
+    * Adds `Enemy` to `Entities`
+  * RemoveEntity
+    * Parameters
+      * id (int)
+    * Removes `Enemy` by `id` from List
+  * GetEntityByID
+    * Return Type: `Enemy`
+    * Parameters
+      * id (int)
+    * Gets `Enemy` from `Entities` by `id`
+   
