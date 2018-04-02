@@ -50,6 +50,20 @@ enemyHealth + 5 = newHealth
 
 The player will encounter a boss at the end of each dungeon.
 
+### Cheat Mode
+
+Upon activating cheat mode, the player will be made invincible to enemy attacks.
+
+### Controlls
+
+The user will use **W**, **A**, **S**, **D**, and mouse clicks when playing the game.
+
+W- Up
+A- Left
+S- Down
+D- Right
+
+Left Mouse Click- Attack
 
 ### Art Style
 
