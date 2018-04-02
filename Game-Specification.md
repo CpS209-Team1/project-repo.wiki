@@ -73,6 +73,7 @@ Enemies will be spawned in waves and they will migrate towards the player. When 
 
 Silent Knight is a pixel top down game. There will be custom made 2d pixel sprites. The design should resemble [Hazelnut Bastille](https://www.aloftstudio.com/hazelnutbastille)
 
+![Image](https://github.com/CpS209-Team1/project-repo/blob/master/temp/sketch.JPG)
 
 ### Sounds
 
