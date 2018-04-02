@@ -61,6 +61,11 @@ Initial meeting</td>
 <td>9 minutes</td>
 </tr>
 <tr>
+<td>4/2/18</td>
+<td>Unit Tests</td>
+<td>3 hours 24 minutes</td>
+</tr>
+<tr>
 <td> </td>
 <td> </td>
 <td> </td>
@@ -68,6 +73,6 @@ Initial meeting</td>
 <tr>
 <td><b>TOTAL TIME</b></td>
 <td> </td>
-<td>13 hours 18 minutes</td>
+<td>16 hours 14 minutes</td>
 </tr>
 </table>
