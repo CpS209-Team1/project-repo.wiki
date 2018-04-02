@@ -58,10 +58,10 @@ Upon activating cheat mode, the player will be made invincible to enemy attacks.
 
 The user will use **W**, **A**, **S**, **D**, and mouse clicks when playing the game.
 
-W- Up
-A- Left
-S- Down
-D- Right
+W- Up  
+A- Left  
+S- Down  
+D- Right  
 
 Left Mouse Click- Attack
 
