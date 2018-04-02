@@ -60,6 +60,11 @@
 <td>2 Hours and 2 Minutes</td>
 </tr>
 <tr>
+<td>April 2, 2018</td>
+<td>Edited Game Specs</td>
+<td>5 Minutes</td>
+</tr>
+<tr>
 <td></td>
 <td></td>
 <td></td>
@@ -67,6 +72,6 @@
 <tr>
 <td><b>TOTAL HOURS</b></td>
 <td></td>
-<td>6 Hours and 35 Minutes</td>
+<td>6 Hours and 40 Minutes</td>
 </tr>
 </table>
