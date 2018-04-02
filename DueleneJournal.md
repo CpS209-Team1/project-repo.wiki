@@ -62,7 +62,7 @@ Initial meeting</td>
 </tr>
 <tr>
 <td>4/2/18</td>
-<td>Unit Tests</td>
+<td>Working on Unit Tests</td>
 <td>3 hours 24 minutes</td>
 </tr>
 <tr>
