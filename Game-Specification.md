@@ -65,6 +65,10 @@ D- Right
 
 Left Mouse Click- Attack
 
+### AI
+
+Enemies will be spawned in waves and they will migrate towards the player. When the enemies are within a certain distance from the player, the enemies will attack the player.
+
 ### Art Style
 
 Silent Knight is a pixel top down game. There will be custom made 2d pixel sprites. The design should resemble [Hazelnut Bastille](https://www.aloftstudio.com/hazelnutbastille)
