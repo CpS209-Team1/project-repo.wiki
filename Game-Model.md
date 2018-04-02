@@ -1,7 +1,6 @@
-## Class
-### UML Class Diagram for Game Model Classes
+## UML Class Diagram for Game Model Classes
 ![UML Class Diagram for Game Model Classes](https://github.com/CpS209-Team1/project-repo/blob/master/ClassDiagram.PNG)
-
+## Class
 ### Command - Abstract Class
 This class is for executing commands on enemies using polymorphism
 * Variables
