@@ -65,6 +65,11 @@
 <td>5 Minutes</td>
 </tr>
 <tr>
+<td>April 2, 2018</td>
+<td>Added Unit Tests</td>
+<td>15 Minutes</td>
+</tr>
+<tr>
 <td></td>
 <td></td>
 <td></td>
@@ -72,6 +77,6 @@
 <tr>
 <td><b>TOTAL HOURS</b></td>
 <td></td>
-<td>6 Hours and 40 Minutes</td>
+<td>6 Hours and 55 Minutes</td>
 </tr>
 </table>
