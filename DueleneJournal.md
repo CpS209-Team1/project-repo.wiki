@@ -66,6 +66,11 @@ Initial meeting</td>
 <td>3 hours 24 minutes</td>
 </tr>
 <tr>
+<td>4/2/18</td>
+<td>Documenting High Score class code</td>
+<td>2 hours</td>
+</tr>
+<tr>
 <td> </td>
 <td> </td>
 <td> </td>
