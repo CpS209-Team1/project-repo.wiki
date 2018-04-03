@@ -77,7 +77,7 @@
 <tr>
 <td>April 3, 2018</td>
 <td>Worked on Border Collision; Started Enemy Spawn with Observer Pattern</td>
-<td>30 Minutes</td>
+<td>20 Minutes</td>
 </tr>
 <tr>
 <td></td>
@@ -87,6 +87,6 @@
 <tr>
 <td><b>TOTAL HOURS</b></td>
 <td></td>
-<td>7 Hours and 03 Minutes</td>
+<td>7 Hours and 23 Minutes</td>
 </tr>
 </table>
