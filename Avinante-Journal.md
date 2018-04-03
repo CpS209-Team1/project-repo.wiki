@@ -70,6 +70,11 @@
 <td>15 Minutes</td>
 </tr>
 <tr>
+<td>April 2, 2018</td>
+<td>Worked on Border Collision</td>
+<td>8 Minutes</td>
+</tr>
+<tr>
 <td></td>
 <td></td>
 <td></td>
@@ -77,6 +82,6 @@
 <tr>
 <td><b>TOTAL HOURS</b></td>
 <td></td>
-<td>6 Hours and 55 Minutes</td>
+<td>7 Hours and 03 Minutes</td>
 </tr>
 </table>
