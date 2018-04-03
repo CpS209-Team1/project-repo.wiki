@@ -75,6 +75,11 @@
 <td>8 Minutes</td>
 </tr>
 <tr>
+<td>April 3, 2018</td>
+<td>Worked on Border Collision; Started Enemy Spawn with Observer Pattern</td>
+<td>30 Minutes</td>
+</tr>
+<tr>
 <td></td>
 <td></td>
 <td></td>
