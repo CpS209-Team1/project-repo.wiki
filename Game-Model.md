@@ -163,4 +163,43 @@ Keeps track of world entities
     * Parameters
       * `id` (int)
     * Gets `Enemy` from `Entities` by `id`
-   
+
+### HighScore
+Keeps track of the high scores of the game
+* Variables 
+  * `highScoreDictionary`(Dictionary<string,string>)
+    * Holds score/player value pairs
+* Methods
+  * ProcessHighScores()
+    * The main method that calls all the others
+  * ReadScores()
+    * Parameters
+      * `highScoreDictionary` (Dictionary<string,string>)
+      * 'scoreList' (List<string>)
+      * 'filename' (string)
+    * Reads in the high score data stored in the text file
+  * WriteScores()
+    * Parameters   
+      * `highScoreDictionary' (Dictionary<string,string>)
+      * 'filename' (string)  
+    * Writes the high score data into the text file
+  * SaveIfHighScore()
+    * Parameters   
+      * 'highScoreDictionary' (Dictionary<string,string>)
+      * 'scoreList' (List<string>)
+      * 'maxEntries' (int)
+      * 'playersScore' (int)
+    * Saves the player's score in the text file if it is one of the 
+      [maxEntries] scores
+  * MakeStorableScore()
+    * Parameters
+      * 'playersScore' (int)
+    * Makes the player's score unique by putting a sequence number
+      on the end of it.
+  * DisplayHighScores()
+    * Parameters
+      * `highScoreDictionary` (Dictionary<string,string>)
+      * 'scoreList' (List<string>)
+    * Displays the HighScores screen, showing the top [maxEntries] scores
+      along with the scoring players' names.
+
