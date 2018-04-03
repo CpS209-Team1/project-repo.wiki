@@ -83,6 +83,11 @@
 <td>Completed Enemy Spawn</td>
 <td>40 Minutes</td>
 </tr>
+</tr>
+<td>April 3, 2018</td>
+<td>Completed Random Enemy Movement</td>
+<td>45 Minutes</td>
+</tr>
 <tr>
 <td></td>
 <td></td>
@@ -91,6 +96,6 @@
 <tr>
 <td><b>TOTAL HOURS</b></td>
 <td></td>
-<td>8 Hours and 03 Minutes</td>
+<td>8 Hours and 48 Minutes</td>
 </tr>
 </table>
