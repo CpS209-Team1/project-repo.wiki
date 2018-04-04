@@ -46,7 +46,7 @@
 <td>Basic Enemy Type</td>
 <td>Required</td>
 <td>Avinante</td>
-<td>In Progress</td>
+<td>In Progress (75%)</td>
 </tr>
 
 <tr>
@@ -100,14 +100,14 @@
 <td>Enemy Spawning</td>
 <td>Required</td>
 <td>Avinante</td>
-<td>In Progress</td>
+<td>In Progress (25%)</td>
 </tr>
 
 <tr>
 <td>Enemy Tracking</td>
 <td>Required</td>
 <td>Avinante</td>
-<td>In Progress</td>
+<td>In Progress (40%)</td>
 </tr>
 
 <tr>
