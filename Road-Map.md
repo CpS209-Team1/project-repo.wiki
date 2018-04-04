@@ -133,7 +133,7 @@
 
 <tr>
 <td>Art/Assets</td>
-<td>Optional</td>
+<td>Required</td>
 <td>All</td>
 <td>In Progress</td>
 </tr>
