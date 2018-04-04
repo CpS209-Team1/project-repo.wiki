@@ -110,6 +110,11 @@
 <td>50 Minutes</td>
 </tr>
 <tr>
+<td>April 4, 2018</td>
+<td>Added Player Damage and Enemy Knockback</td>
+<td>30 Minutes</td>
+</tr>
+<tr>
 <td></td>
 <td></td>
 <td></td>
@@ -117,6 +122,6 @@
 <tr>
 <td><b>TOTAL HOURS</b></td>
 <td></td>
-<td>10 Hours and 38 Minutes</td>
+<td>11 Hours and 08 Minutes</td>
 </tr>
 </table>
