@@ -46,7 +46,7 @@
 <td>Basic Enemy Type</td>
 <td>Required</td>
 <td>Avinante</td>
-<td>In Progress (75%)</td>
+<td>Complete</td>
 </tr>
 
 <tr>
