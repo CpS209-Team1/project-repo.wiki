@@ -100,6 +100,11 @@
 <td>50 Minutes</td>
 </tr>
 <tr>
+<td>April 4, 2018</td>
+<td>Added Enemy Tracking</td>
+<td>5 Minutes</td>
+</tr>
+<tr>
 <td></td>
 <td></td>
 <td></td>
@@ -107,6 +112,6 @@
 <tr>
 <td><b>TOTAL HOURS</b></td>
 <td></td>
-<td>9 Hours and 43 Minutes</td>
+<td>9 Hours and 48 Minutes</td>
 </tr>
 </table>
