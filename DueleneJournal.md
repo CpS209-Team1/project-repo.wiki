@@ -83,6 +83,6 @@ Initial meeting</td>
 <tr>
 <td><b>TOTAL TIME</b></td>
 <td> </td>
-<td>18 hours 14 minutes</td>
+<td>18 hours 36 minutes</td>
 </tr>
 </table>
