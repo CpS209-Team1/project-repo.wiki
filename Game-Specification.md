@@ -44,11 +44,27 @@ Once the player has defeated the final boss, the game is over and the score will
 
 ### Progression and Challenge
 
-Enemies will progressively get harder every wave. Their difficulty will be calculated by the following:  
+Enemies will progressively get harder every wave. Enemies will deal 2 damage per attack. Their difficulty will be calculated by the following:  
 
 enemyHealth + 5 = newHealth
 
+The payer will start off with 20 health and there is no way the player can regain health. The player will inflict 2 damage per attack. In the A level players will be able to use melee or ranged weapons.
+
 The player will encounter a boss at the end of each dungeon.
+
+### Difficulties
+
+There will be an Easy, Normal, and Hard.
+
+Easy- Enemies have a base health of 5
+Normal- Enemies have a base health of 10
+Hard- Enemies have a base health of 20
+
+### Scoring
+
+Points will be awarded per enemy defeated to a maximum of 100 completion points. If a player does not complete the dungeon (he doesn't defeat the final level), the points awarded will be the total of all enemies defeated. If a player does complete the dungeon, a multiplier will be applied based on completion time (lower times are awarded more points). Point calculation if a player completes the dungeon is as follows:
+
+(1000 * (1/numberOfSeconds)) + 100 (completion) = total points
 
 ### Cheat Mode
 
@@ -65,9 +81,11 @@ D- Right
 
 Left Mouse Click- Attack
 
+To attack, the player will have to face the direction in which they wish to attack. The enemies have to be within a 30 pixel radius of the player.
+
 ### AI
 
-Enemies will be spawned in waves and they will migrate towards the player. When the enemies are within a certain distance from the player, the enemies will attack the player.
+10 enemies will be spawned in waves on the edge of the map and they will migrate towards the player. When the enemies are within a certain distance from the player, the enemies will attack the player.
 
 ### Art Style
 
