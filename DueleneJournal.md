@@ -71,6 +71,11 @@ Initial meeting</td>
 <td>2 hours</td>
 </tr>
 <tr>
+<td>4/3/18</td>
+<td>Began implementing the feedback.</td>
+<td>2 hours</td>
+</tr>
+<tr>
 <td> </td>
 <td> </td>
 <td> </td>
