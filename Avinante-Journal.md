@@ -95,6 +95,11 @@
 <td>5 Minutes</td>
 </tr>
 <tr>
+<td>April 3, 2018</td>
+<td>Added Basic Combat</td>
+<td>50 Minutes</td>
+</tr>
+<tr>
 <td></td>
 <td></td>
 <td></td>
@@ -102,6 +107,6 @@
 <tr>
 <td><b>TOTAL HOURS</b></td>
 <td></td>
-<td>8 Hours and 53 Minutes</td>
+<td>9 Hours and 43 Minutes</td>
 </tr>
 </table>
