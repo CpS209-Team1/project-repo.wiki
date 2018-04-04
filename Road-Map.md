@@ -114,7 +114,7 @@
 <td>Player/Entity Health</td>
 <td>Optional</td>
 <td>Avinante</td>
-<td>In Progress (50%)</td>
+<td>In Progress (90%)</td>
 </tr>
 
 <tr>
