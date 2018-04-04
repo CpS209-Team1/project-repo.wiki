@@ -102,6 +102,6 @@
 <tr>
 <td><b>TOTAL HOURS</b></td>
 <td></td>
-<td>8 Hours and 48 Minutes</td>
+<td>8 Hours and 53 Minutes</td>
 </tr>
 </table>
