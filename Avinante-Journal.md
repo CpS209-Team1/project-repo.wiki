@@ -115,6 +115,11 @@
 <td>30 Minutes</td>
 </tr>
 <tr>
+<td>April 4, 2018</td>
+<td>Added Spawn Waves</td>
+<td>5 Minutes</td>
+</tr>
+<tr>
 <td></td>
 <td></td>
 <td></td>
@@ -122,6 +127,6 @@
 <tr>
 <td><b>TOTAL HOURS</b></td>
 <td></td>
-<td>11 Hours and 08 Minutes</td>
+<td>11 Hours and 13 Minutes</td>
 </tr>
 </table>
