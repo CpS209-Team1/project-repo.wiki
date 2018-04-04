@@ -98,14 +98,14 @@
 
 <tr>
 <td>Enemy Spawning</td>
-<td>Optional</td>
+<td>Required</td>
 <td>Avinante</td>
 <td>In Progress</td>
 </tr>
 
 <tr>
 <td>Enemy Tracking</td>
-<td>Optional</td>
+<td>Required</td>
 <td>Avinante</td>
 <td>In Progress</td>
 </tr>
