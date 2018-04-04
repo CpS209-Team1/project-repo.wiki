@@ -53,7 +53,7 @@
 <td>Basic Player Attack</td>
 <td>Required</td>
 <td>Avinante</td>
-<td>In Progress</td>
+<td>Complete</td>
 </tr>
 
 <tr>
