@@ -79,14 +79,20 @@
 <td>Worked on Border Collision; Started Enemy Spawn with Observer Pattern</td>
 <td>20 Minutes</td>
 </tr>
+<tr>
 <td>April 3, 2018</td>
 <td>Completed Enemy Spawn</td>
 <td>40 Minutes</td>
 </tr>
-</tr>
+<tr>
 <td>April 3, 2018</td>
 <td>Completed Random Enemy Movement</td>
 <td>45 Minutes</td>
+</tr>
+<tr>
+<td>April 3, 2018</td>
+<td>Fixed Game Specs</td>
+<td>5 Minutes</td>
 </tr>
 <tr>
 <td></td>
