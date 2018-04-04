@@ -107,7 +107,7 @@
 <td>Enemy Tracking</td>
 <td>Required</td>
 <td>Avinante</td>
-<td>In Progress (40%)</td>
+<td>Complete</td>
 </tr>
 
 <tr>
