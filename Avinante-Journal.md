@@ -105,6 +105,11 @@
 <td>5 Minutes</td>
 </tr>
 <tr>
+<td>April 4, 2018</td>
+<td>Fixed Model View</td>
+<td>50 Minutes</td>
+</tr>
+<tr>
 <td></td>
 <td></td>
 <td></td>
@@ -112,6 +117,6 @@
 <tr>
 <td><b>TOTAL HOURS</b></td>
 <td></td>
-<td>9 Hours and 48 Minutes</td>
+<td>10 Hours and 38 Minutes</td>
 </tr>
 </table>
