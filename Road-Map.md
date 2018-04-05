@@ -67,14 +67,14 @@
 <td>Difficulty Selection</td>
 <td>Required</td>
 <td>Avinante</td>
-<td>Not Started</td>
+<td>75% Complete</td>
 </tr>
 
 <tr>
 <td>Cheat Mode</td>
 <td>Required</td>
 <td>Avinante</td>
-<td>Not Started</td>
+<td>Completed</td>
 </tr>
 
 <tr>
