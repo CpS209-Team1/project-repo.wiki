@@ -125,6 +125,11 @@
 <td>20 Minutes</td>
 </tr>
 <tr>
+<td>April 5, 2018</td>
+<td>Added Comments</td>
+<td>15 Minutes</td>
+</tr>
+<tr>
 <td></td>
 <td></td>
 <td></td>
@@ -132,6 +137,6 @@
 <tr>
 <td><b>TOTAL HOURS</b></td>
 <td></td>
-<td>11 Hours and 33 Minutes</td>
+<td>11 Hours and 48 Minutes</td>
 </tr>
 </table>
