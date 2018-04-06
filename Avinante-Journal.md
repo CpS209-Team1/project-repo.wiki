@@ -130,6 +130,21 @@
 <td>15 Minutes</td>
 </tr>
 <tr>
+<td>April 5, 2018</td>
+<td>Created Health Bar Sprite</td>
+<td>30 Minutes</td>
+</tr>
+<tr>
+<td>April 5, 2018</td>
+<td>Banged Head Because Sprite Sheet Animation Wouldn't Work</td>
+<td>3 Hours</td>
+</tr>
+<tr>
+<td>April 6, 2018</td>
+<td>Woke up and thought of way to make sprite sheet work and implemented it</td>
+<td>25 Minutes</td>
+</tr>
+<tr>
 <td></td>
 <td></td>
 <td></td>
@@ -137,6 +152,6 @@
 <tr>
 <td><b>TOTAL HOURS</b></td>
 <td></td>
-<td>11 Hours and 48 Minutes</td>
+<td>15 Hours and 43 Minutes</td>
 </tr>
 </table>
