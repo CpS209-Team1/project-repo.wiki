@@ -155,6 +155,11 @@
 <td>15 Minutes</td>
 </tr>
 <tr>
+<td>April 6, 2018</td>
+<td>Made Enemies Stay within Viewport</td>
+<td>15 Minutes</td>
+</tr>
+<tr>
 <td></td>
 <td></td>
 <td></td>
@@ -162,6 +167,6 @@
 <tr>
 <td><b>TOTAL HOURS</b></td>
 <td></td>
-<td>15 Hours and 58 Minutes</td>
+<td>16 Hours and 13 Minutes</td>
 </tr>
 </table>
