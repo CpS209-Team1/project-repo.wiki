@@ -86,7 +86,7 @@ Initial meeting</td>
 <td>27 minutes</td>
 </tr>
 <tr>
-<td>4/3/18</td>
+<td>4/5/18</td>
 <td>Trying to update code on Github</td>
 <td>45 minutes</td>
 </tr>
