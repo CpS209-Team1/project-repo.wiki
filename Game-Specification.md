@@ -56,8 +56,8 @@ The player will encounter a boss at the end of each dungeon.
 
 There will be an Easy, Normal, and Hard.
 
-Easy- Enemies have a base health of 5
-Normal- Enemies have a base health of 10
+Easy- Enemies have a base health of 5  
+Normal- Enemies have a base health of 10  
 Hard- Enemies have a base health of 20
 
 ### Scoring
