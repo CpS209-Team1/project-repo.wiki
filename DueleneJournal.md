@@ -73,7 +73,22 @@ Initial meeting</td>
 <tr>
 <td>4/3/18</td>
 <td>Began implementing the feedback.</td>
-<td>2 hours</td>
+<td>22 minutes</td>
+</tr>
+<tr>
+<td>4/4/18</td>
+<td>Redoing High Scores.</td>
+<td>2 hours 4 minutes</td>
+</tr>
+<tr>
+<td>4/4/18</td>
+<td>Attempted to start a title page</td>
+<td>27 minutes</td>
+</tr>
+<tr>
+<td>4/3/18</td>
+<td>Trying to update code on Github</td>
+<td>45 minutes</td>
 </tr>
 <tr>
 <td> </td>
@@ -83,6 +98,6 @@ Initial meeting</td>
 <tr>
 <td><b>TOTAL TIME</b></td>
 <td> </td>
-<td>18 hours 36 minutes</td>
+<td>22 hours 20 minutes</td>
 </tr>
 </table>
