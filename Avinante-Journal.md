@@ -145,6 +145,11 @@
 <td>25 Minutes</td>
 </tr>
 <tr>
+<td>April 6, 2018</td>
+<td>Added Level Counter UI</td>
+<td>1 Hour</td>
+</tr>
+<tr>
 <td></td>
 <td></td>
 <td></td>
