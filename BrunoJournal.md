@@ -36,4 +36,22 @@
 <td>2 hours</td>
 </tr>
 
+<tr>
+<td>April 4, 2018</td>
+<td>Working on serialization format in separate test environment </td>
+<td>2 hours</td>
+</tr>
+
+<tr>
+<td>April 6, 2018</td>
+<td>Working on serialization format in separate test environment and implemented into SilentKnight project</td>
+<td>2 hours</td>
+</tr>
+
+<tr>
+<td>April 7, 2018</td>
+<td>Implemented save functionality to project</td>
+<td>1 hours</td>
+</tr>
+
 </table>
