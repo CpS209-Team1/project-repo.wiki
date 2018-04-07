@@ -170,6 +170,11 @@
 <td>35 Minutes</td>
 </tr>
 <tr>
+<td>April 7, 2018</td>
+<td>Finished UI and Scoring</td>
+<td>1 Hour 7 Minutes</td>
+</tr>
+<tr>
 <td></td>
 <td></td>
 <td></td>
@@ -177,6 +182,6 @@
 <tr>
 <td><b>TOTAL HOURS</b></td>
 <td></td>
-<td>17 Hours and 28 Minutes</td>
+<td>18 Hours and 35 Minutes</td>
 </tr>
 </table>
