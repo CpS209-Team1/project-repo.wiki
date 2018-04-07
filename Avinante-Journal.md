@@ -165,6 +165,11 @@
 <td>40 Minutes</td>
 </tr>
 <tr>
+<td>April 7, 2018</td>
+<td>Added Scoring</td>
+<td>35 Minutes</td>
+</tr>
+<tr>
 <td></td>
 <td></td>
 <td></td>
@@ -172,6 +177,6 @@
 <tr>
 <td><b>TOTAL HOURS</b></td>
 <td></td>
-<td>16 Hours and 53 Minutes</td>
+<td>17 Hours and 28 Minutes</td>
 </tr>
 </table>
