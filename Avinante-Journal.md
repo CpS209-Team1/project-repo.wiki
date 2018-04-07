@@ -160,6 +160,11 @@
 <td>15 Minutes</td>
 </tr>
 <tr>
+<td>April 6, 2018</td>
+<td>Debugged and Deleted Unneeded Variables</td>
+<td>40 Minutes</td>
+</tr>
+<tr>
 <td></td>
 <td></td>
 <td></td>
@@ -167,6 +172,6 @@
 <tr>
 <td><b>TOTAL HOURS</b></td>
 <td></td>
-<td>16 Hours and 13 Minutes</td>
+<td>16 Hours and 53 Minutes</td>
 </tr>
 </table>
