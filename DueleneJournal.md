@@ -106,6 +106,16 @@ Initial meeting</td>
 <td>1 hour 2 minutes</td>
 </tr>
 <tr>
+<td>4/9/18</td>
+<td>Getting Main screen to talk to peripheral screens</td>
+<td>1 hour 7 minutes</td>
+</tr>
+<tr>
+<td>4/9/18</td>
+<td>Trying to merge code; updating README.md and journal</td>
+<td>1 hour 22 minutes</td>
+</tr>
+<tr>
 <td> </td>
 <td> </td>
 <td> </td>
@@ -113,6 +123,6 @@ Initial meeting</td>
 <tr>
 <td><b>TOTAL TIME</b></td>
 <td> </td>
-<td>28 hours 28 minutes</td>
+<td>30 hours 57 minutes</td>
 </tr>
 </table>
