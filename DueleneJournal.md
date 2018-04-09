@@ -91,6 +91,21 @@ Initial meeting</td>
 <td>45 minutes</td>
 </tr>
 <tr>
+<td>4/6/18</td>
+<td>Working on High Scores</td>
+<td>2 hours 37 minutes</td>
+</tr>
+<tr>
+<td>4/7/18</td>
+<td>Worked on Title Screen</td>
+<td>2 hours 29 minutes</td>
+</tr>
+<tr>
+<td>4/9/18</td>
+<td>Working on High Scores</td>
+<td>1 hour 2 minutes</td>
+</tr>
+<tr>
 <td> </td>
 <td> </td>
 <td> </td>
@@ -98,6 +113,6 @@ Initial meeting</td>
 <tr>
 <td><b>TOTAL TIME</b></td>
 <td> </td>
-<td>22 hours 20 minutes</td>
+<td>28 hours 28 minutes</td>
 </tr>
 </table>
