@@ -75,7 +75,7 @@
 <tr>
 <td></td>
 <td></td>
-<td>16</td>
+<td>16 hours</td>
 </tr>
 
 </table>
