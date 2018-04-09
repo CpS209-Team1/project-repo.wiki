@@ -69,11 +69,11 @@
 <tr>
 <th></th>
 <th></th>
-<th>Total Time</th>
+<th></th>
 </tr>
 
 <tr>
-<td></td>
+<td>TOTAL TIME</td>
 <td></td>
 <td>16 hours</td>
 </tr>
