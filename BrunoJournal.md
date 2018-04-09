@@ -65,19 +65,17 @@
 <td>merging of single and multi-page branches</td>
 <td>2 hours</td>
 </tr>
-</table>
-
-<table>
 
 <tr>
 <th></th>
 <th></th>
 <th>Total Time</th>
 </tr>
+
 <tr>
 <td></td>
 <td></td>
-<td></td>
+<td>16</td>
 </tr>
 
 </table>
