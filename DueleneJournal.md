@@ -2,7 +2,7 @@
 <tr>
 <th>Date</th>
 <th>Accomplished</th>
-<th>Time<th>
+<th>Time</th>
 </tr>
 <tr>
 <td>3/20/18</td>
