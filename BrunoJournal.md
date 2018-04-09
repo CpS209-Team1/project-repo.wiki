@@ -54,4 +54,15 @@
 <td>1 hours</td>
 </tr>
 
+<tr>
+<td>April 8, 2018</td>
+<td>Added pause menu option</td>
+<td>2 hours</td>
+</tr>
+
+<tr>
+<td>April 9, 2018</td>
+<td>merging of single and multi-page branches</td>
+<td>2 hours</td>
+</tr>
 </table>
