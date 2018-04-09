@@ -24,7 +24,7 @@
 <tr>
 <td>About Screen</td>
 <td>Required</td>
-<td>Olson / Bruno</td>
+<td>Olson</td>
 <td>In Progress</td>
 </tr>
 
