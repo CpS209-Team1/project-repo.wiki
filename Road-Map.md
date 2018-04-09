@@ -10,14 +10,14 @@
 <tr>
 <td>Title Screen</td>
 <td>Required</td>
-<td>Olson / Bruno</td>
+<td>Olson</td>
 <td>In Progress</td>
 </tr>
 
 <tr>
 <td>Help Screen</td>
 <td>Required</td>
-<td>Olson / Bruno</td>
+<td>Olson</td>
 <td>In Progress</td>
 </tr>
 
@@ -80,7 +80,7 @@
 <tr>
 <td>Basic Sound Effects</td>
 <td>Required</td>
-<td>Olson / Bruno</td>
+<td>Bruno</td>
 <td>Not Started</td>
 </tr>
 
