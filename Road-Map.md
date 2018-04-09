@@ -60,7 +60,7 @@
 <td>Data Save/Load</td>
 <td>Required</td>
 <td>Bruno</td>
-<td>In Progress</td>
+<td>Completed</td>
 </tr>
 
 <tr>
