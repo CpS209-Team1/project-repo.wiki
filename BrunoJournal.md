@@ -66,3 +66,18 @@
 <td>2 hours</td>
 </tr>
 </table>
+
+<table>
+
+<tr>
+<th></th>
+<th></th>
+<th>Total Time</th>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+
+</table>
