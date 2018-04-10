@@ -180,6 +180,11 @@
 <td>55 Minutes</td>
 </tr>
 <tr>
+<td>April 10, 2018</td>
+<td>Fixed GUI Bugs</td>
+<td>2 Hours</td>
+</tr>
+<tr>
 <td></td>
 <td></td>
 <td></td>
@@ -187,6 +192,6 @@
 <tr>
 <td><b>TOTAL HOURS</b></td>
 <td></td>
-<td>19 Hours and 30 Minutes</td>
+<td>21 Hours and 30 Minutes</td>
 </tr>
 </table>
