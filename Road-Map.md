@@ -67,7 +67,7 @@
 <td>Difficulty Selection</td>
 <td>Required</td>
 <td>Avinante</td>
-<td>75% Complete</td>
+<td>Complete</td>
 </tr>
 
 <tr>
@@ -78,10 +78,10 @@
 </tr>
 
 <tr>
-<td>Basic Sound Effects</td>
+<td>Enemy Tracking</td>
 <td>Required</td>
-<td>Bruno</td>
-<td>Not Started</td>
+<td>Avinante</td>
+<td>Complete</td>
 </tr>
 
 </table>
@@ -97,17 +97,17 @@
 </tr>
 
 <tr>
+<td>Basic Sound Effects</td>
+<td>Required</td>
+<td>Bruno</td>
+<td>Not Started</td>
+</tr>
+
+<tr>
 <td>Enemy Spawning</td>
 <td>Required</td>
 <td>Avinante</td>
 <td>In Progress (25%)</td>
-</tr>
-
-<tr>
-<td>Enemy Tracking</td>
-<td>Required</td>
-<td>Avinante</td>
-<td>Complete</td>
 </tr>
 
 <tr>
