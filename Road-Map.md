@@ -84,6 +84,13 @@
 <td>Complete</td>
 </tr>
 
+<tr>
+<td>Basic Sound Effects</td>
+<td>Required</td>
+<td>Bruno</td>
+<td>In Progress</td>
+</tr>
+
 </table>
 
 ## Beta (April 16, 2018)
@@ -94,13 +101,6 @@
 <th>Type</th>
 <th>Developer(s)</th>
 <th>Status</th>
-</tr>
-
-<tr>
-<td>Basic Sound Effects</td>
-<td>Required</td>
-<td>Bruno</td>
-<td>Not Started</td>
 </tr>
 
 <tr>
