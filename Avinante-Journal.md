@@ -175,6 +175,11 @@
 <td>1 Hour 7 Minutes</td>
 </tr>
 <tr>
+<td>April 9, 2018</td>
+<td>Worked on Title Screen</td>
+<td>55 Minutes</td>
+</tr>
+<tr>
 <td></td>
 <td></td>
 <td></td>
@@ -182,6 +187,6 @@
 <tr>
 <td><b>TOTAL HOURS</b></td>
 <td></td>
-<td>18 Hours and 35 Minutes</td>
+<td>19 Hours and 30 Minutes</td>
 </tr>
 </table>
