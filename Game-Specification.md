@@ -60,6 +60,14 @@ Easy- Enemies have a base health of 5
 Normal- Enemies have a base health of 10  
 Hard- Enemies have a base health of 20
 
+### Boss
+
+The boss will be a creature from the unknown depths of the earth's crust. He will have a health of 50 and will attack the player with 5 attack damage.
+
+### Saving
+
+Saving is invoked when a level is completed or by the player pressing `Escape` and then invoking save from there.
+
 ### Scoring
 
 Points will be awarded per enemy defeated to a maximum of 100 completion points. If a player does not complete the dungeon (he doesn't defeat the final level), the points awarded will be the total of all enemies defeated. If a player does complete the dungeon, a multiplier will be applied based on completion time (lower times are awarded more points). Point calculation if a player completes the dungeon is as follows:
