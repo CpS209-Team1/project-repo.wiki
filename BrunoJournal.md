@@ -67,6 +67,12 @@
 </tr>
 
 <tr>
+<td>April 10, 2018</td>
+<td>saving and loading in gui</td>
+<td>2 hours</td>
+</tr>
+
+<tr>
 <th></th>
 <th></th>
 <th></th>
@@ -75,7 +81,7 @@
 <tr>
 <td>TOTAL TIME</td>
 <td></td>
-<td>16 hours</td>
+<td>18 hours</td>
 </tr>
 
 </table>
