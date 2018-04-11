@@ -116,6 +116,21 @@ Initial meeting</td>
 <td>1 hour 22 minutes</td>
 </tr>
 <tr>
+<td>4/9/18</td>
+<td>Help and About screens</td>
+<td>4 hour 9 minutes</td>
+</tr>
+<tr>
+<td>4/9/18</td>
+<td>High Scores</td>
+<td>5 hour 13 minutes</td>
+</tr>
+<tr>
+<td>4/9/18</td>
+<td>Working on Alpha documentation/submission requirements</td>
+<td>1 hour 18 minutes</td>
+</tr>
+<tr>
 <td> </td>
 <td> </td>
 <td> </td>
@@ -123,6 +138,6 @@ Initial meeting</td>
 <tr>
 <td><b>TOTAL TIME</b></td>
 <td> </td>
-<td>30 hours 57 minutes</td>
+<td>41 hours 37 minutes</td>
 </tr>
 </table>
