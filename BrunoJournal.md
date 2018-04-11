@@ -73,6 +73,12 @@
 </tr>
 
 <tr>
+<td>April 10, 2018</td>
+<td>finalizing Alpha</td>
+<td>5 hours</td>
+</tr>
+
+<tr>
 <th></th>
 <th></th>
 <th></th>
@@ -81,7 +87,7 @@
 <tr>
 <td>TOTAL TIME</td>
 <td></td>
-<td>18 hours</td>
+<td>23 hours</td>
 </tr>
 
 </table>
