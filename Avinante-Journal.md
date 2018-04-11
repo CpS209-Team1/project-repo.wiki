@@ -185,6 +185,11 @@
 <td>2 Hours</td>
 </tr>
 <tr>
+<td>April 10, 2018</td>
+<td>Added Text to About and Help</td>
+<td>20 Minutes</td>
+</tr>
+<tr>
 <td></td>
 <td></td>
 <td></td>
@@ -192,6 +197,6 @@
 <tr>
 <td><b>TOTAL HOURS</b></td>
 <td></td>
-<td>21 Hours and 30 Minutes</td>
+<td>22 Hours and 20 Minutes</td>
 </tr>
 </table>
