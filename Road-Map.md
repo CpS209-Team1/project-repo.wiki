@@ -11,21 +11,21 @@
 <td>Title Screen</td>
 <td>Required</td>
 <td>Olson</td>
-<td>In Progress</td>
+<td>Complete</td>
 </tr>
 
 <tr>
 <td>Help Screen</td>
 <td>Required</td>
 <td>Olson</td>
-<td>In Progress</td>
+<td>Complete</td>
 </tr>
 
 <tr>
 <td>About Screen</td>
 <td>Required</td>
 <td>Olson</td>
-<td>In Progress</td>
+<td>Complete</td>
 </tr>
 
 <tr>
@@ -39,7 +39,7 @@
 <td>Live Action Gameplay/Controls</td>
 <td>Required</td>
 <td>Avinante / Bruno</td>
-<td>Completed</td>
+<td>Complete</td>
 </tr>
 
 <tr>
@@ -60,7 +60,7 @@
 <td>Data Save/Load</td>
 <td>Required</td>
 <td>Bruno</td>
-<td>Completed</td>
+<td>Complete</td>
 </tr>
 
 <tr>
