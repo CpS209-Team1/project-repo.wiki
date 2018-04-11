@@ -195,6 +195,11 @@
 <td>30 Minutes</td>
 </tr>
 <tr>
+<td>April 11, 2018</td>
+<td>Implemented Game Restart</td>
+<td>40 Minutes</td>
+</tr>
+<tr>
 <td></td>
 <td></td>
 <td></td>
@@ -202,6 +207,6 @@
 <tr>
 <td><b>TOTAL HOURS</b></td>
 <td></td>
-<td>22 Hours and 50 Minutes</td>
+<td>23 Hours and 30 Minutes</td>
 </tr>
 </table>
