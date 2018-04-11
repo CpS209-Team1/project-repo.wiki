@@ -29,13 +29,6 @@
 </tr>
 
 <tr>
-<td>High Score Screen</td>
-<td>Required</td>
-<td>Olson</td>
-<td>Complete</td>
-</tr>
-
-<tr>
 <td>Live Action Gameplay/Controls</td>
 <td>Required</td>
 <td>Avinante / Bruno</td>
@@ -108,6 +101,13 @@
 <td>Required</td>
 <td>Bruno</td>
 <td>In Progress (complete in the Model, but not in the View)</td>
+</tr>
+
+<tr>
+<td>High Score Screen</td>
+<td>Required</td>
+<td>Olson</td>
+<td>In Progress (85%)</td>
 </tr>
 
 <tr>
