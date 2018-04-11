@@ -67,7 +67,7 @@
 <td>Cheat Mode</td>
 <td>Required</td>
 <td>Avinante</td>
-<td>Completed</td>
+<td>Complete</td>
 </tr>
 
 <tr>
