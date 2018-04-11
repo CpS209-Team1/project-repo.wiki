@@ -190,6 +190,11 @@
 <td>20 Minutes</td>
 </tr>
 <tr>
+<td>April 11, 2018</td>
+<td>Added Difficulty and Cheat Selection</td>
+<td>30 Minutes</td>
+</tr>
+<tr>
 <td></td>
 <td></td>
 <td></td>
@@ -197,6 +202,6 @@
 <tr>
 <td><b>TOTAL HOURS</b></td>
 <td></td>
-<td>22 Hours and 20 Minutes</td>
+<td>22 Hours and 50 Minutes</td>
 </tr>
 </table>
