@@ -32,7 +32,7 @@
 <td>High Score Screen</td>
 <td>Required</td>
 <td>Olson</td>
-<td>In Progress</td>
+<td>Complete</td>
 </tr>
 
 <tr>
@@ -57,7 +57,7 @@
 </tr>
 
 <tr>
-<td>Data Save/Load</td>
+<td>Data Saved</td>
 <td>Required</td>
 <td>Bruno</td>
 <td>Complete</td>
@@ -88,7 +88,7 @@
 <td>Basic Sound Effects</td>
 <td>Required</td>
 <td>Bruno</td>
-<td>In Progress</td>
+<td>Complete</td>
 </tr>
 
 </table>
@@ -101,6 +101,13 @@
 <th>Type</th>
 <th>Developer(s)</th>
 <th>Status</th>
+</tr>
+
+<tr>
+<td>Data Load</td>
+<td>Required</td>
+<td>Bruno</td>
+<td>In Progress (complete in the Model, but not in the View)</td>
 </tr>
 
 <tr>
