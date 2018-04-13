@@ -210,6 +210,11 @@
 <td>1 Hour</td>
 </tr>
 <tr>
+<td>April 13, 2018</td>
+<td>Added Directional Attacks</td>
+<td>10 Minutes</td>
+</tr>
+<tr>
 <td></td>
 <td></td>
 <td></td>
@@ -217,6 +222,6 @@
 <tr>
 <td><b>TOTAL HOURS</b></td>
 <td></td>
-<td>27 Hours and 0 Minutes</td>
+<td>27 Hours and 10 Minutes</td>
 </tr>
 </table>
