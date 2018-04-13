@@ -100,14 +100,14 @@
 <td>Data Load</td>
 <td>Required</td>
 <td>Bruno</td>
-<td>In Progress (complete in the Model, but not in the View)</td>
+<td>Complete</td>
 </tr>
 
 <tr>
 <td>High Score Screen</td>
 <td>Required</td>
 <td>Olson</td>
-<td>In Progress (85%)</td>
+<td>Complete</td>
 </tr>
 
 <tr>
@@ -121,14 +121,14 @@
 <td>Player/Entity Health</td>
 <td>Optional</td>
 <td>Avinante</td>
-<td>In Progress (90%)</td>
+<td>Complete</td>
 </tr>
 
 <tr>
 <td>Multiple Enemy Types/Behaviors</td>
 <td>Optional</td>
 <td>Avinante / Bruno</td>
-<td>Not Started</td>
+<td>In Progress</td>
 </tr>
 
 <tr>
