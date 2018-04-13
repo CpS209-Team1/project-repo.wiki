@@ -200,6 +200,11 @@
 <td>40 Minutes</td>
 </tr>
 <tr>
+<td>April 12, 2018</td>
+<td>Fixed Bugs and Helped Implement High Scores</td>
+<td>2 Hours 30 Minutes</td>
+</tr>
+<tr>
 <td></td>
 <td></td>
 <td></td>
@@ -207,6 +212,6 @@
 <tr>
 <td><b>TOTAL HOURS</b></td>
 <td></td>
-<td>23 Hours and 30 Minutes</td>
+<td>26 Hours and 0 Minutes</td>
 </tr>
 </table>
