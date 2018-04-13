@@ -211,6 +211,11 @@
 </tr>
 <tr>
 <td>April 13, 2018</td>
+<td>Fixed Loading and Added Trolls</td>
+<td>40 Minutes</td>
+</tr>
+<tr>
+<td>April 13, 2018</td>
 <td>Added Directional Attacks</td>
 <td>10 Minutes</td>
 </tr>
@@ -222,6 +227,6 @@
 <tr>
 <td><b>TOTAL HOURS</b></td>
 <td></td>
-<td>27 Hours and 10 Minutes</td>
+<td>27 Hours and 50 Minutes</td>
 </tr>
 </table>
