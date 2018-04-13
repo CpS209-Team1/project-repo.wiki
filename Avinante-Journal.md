@@ -205,6 +205,11 @@
 <td>2 Hours 30 Minutes</td>
 </tr>
 <tr>
+<td>April 13, 2018</td>
+<td>Made Game More Playable</td>
+<td>1 Hour</td>
+</tr>
+<tr>
 <td></td>
 <td></td>
 <td></td>
@@ -212,6 +217,6 @@
 <tr>
 <td><b>TOTAL HOURS</b></td>
 <td></td>
-<td>26 Hours and 0 Minutes</td>
+<td>27 Hours and 0 Minutes</td>
 </tr>
 </table>
