@@ -128,14 +128,14 @@
 <td>Multiple Enemy Types/Behaviors</td>
 <td>Optional</td>
 <td>Avinante / Bruno</td>
-<td>In Progress</td>
+<td>Complete</td>
 </tr>
 
 <tr>
 <td>Multiple Player Attacks/Abilities</td>
 <td>Optional</td>
 <td>Avinante / Bruno</td>
-<td>Not Started</td>
+<td>Complete</td>
 </tr>
 
 <tr>
