@@ -118,17 +118,37 @@ Initial meeting</td>
 <tr>
 <td>4/9/18</td>
 <td>Help and About screens</td>
-<td>4 hour 9 minutes</td>
+<td>3 hour 39 minutes</td>
 </tr>
 <tr>
-<td>4/9/18</td>
+<td>4/10/18</td>
+<td>Help and About screens</td>
+<td>30 minutes</td>
+</tr>
+<tr>
+<td>4/10/18</td>
 <td>High Scores</td>
 <td>5 hour 13 minutes</td>
 </tr>
 <tr>
-<td>4/9/18</td>
+<td>4/10/18</td>
 <td>Working on Alpha documentation/submission requirements</td>
 <td>1 hour 18 minutes</td>
+</tr>
+<tr>
+<td>4/10/18</td>
+<td>High Scores</td>
+<td>12 minutes</td>
+</tr>
+<tr>
+<td>4/11/18</td>
+<td>Getting High Scores integrated into the other code</td>
+<td>1 hour 24 minutes</td>
+</tr>
+<tr>
+<td>4/13/18</td>
+<td>Sword for High Scores screen</td>
+<td>1 hour </td>
 </tr>
 <tr>
 <td> </td>
@@ -138,6 +158,6 @@ Initial meeting</td>
 <tr>
 <td><b>TOTAL TIME</b></td>
 <td> </td>
-<td>41 hours 37 minutes</td>
+<td>44 hours 13 minutes</td>
 </tr>
 </table>
