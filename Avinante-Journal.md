@@ -225,6 +225,11 @@
 <td>3 Hours 45 Minutes</td>
 </tr>
 <tr>
+<td>April 15, 2018</td>
+<td>Added Ranged Player Attacks</td>
+<td>30 Minutes</td>
+</tr>
+<tr>
 <td></td>
 <td></td>
 <td></td>
@@ -232,6 +237,6 @@
 <tr>
 <td><b>TOTAL HOURS</b></td>
 <td></td>
-<td>31 Hours and 35 Minutes</td>
+<td>32 Hours and 5 Minutes</td>
 </tr>
 </table>
