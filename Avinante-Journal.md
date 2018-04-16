@@ -240,6 +240,11 @@
 <td>15 Minutes</td>
 </tr>
 <tr>
+<td>April 16, 2018</td>
+<td>Squashed Bugs</td>
+<td>45 Minutes</td>
+</tr>
+<tr>
 <td></td>
 <td></td>
 <td></td>
@@ -247,6 +252,6 @@
 <tr>
 <td><b>TOTAL HOURS</b></td>
 <td></td>
-<td>36 Hours and 20 Minutes</td>
+<td>37 Hours and 5 Minutes</td>
 </tr>
 </table>
