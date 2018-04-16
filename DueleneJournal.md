@@ -151,6 +151,18 @@ Initial meeting</td>
 <td>1 hour </td>
 </tr>
 <tr>
+<td>4/13/18</td>
+<td>
+Updating documentation</td>
+<td>19 minutes</td>
+</tr>
+<tr>
+<td>4/16/18</td>
+<td>
+Testing for Beta</td>
+<td>19 minutes</td>
+</tr>
+<tr>
 <td> </td>
 <td> </td>
 <td> </td>
@@ -158,6 +170,6 @@ Initial meeting</td>
 <tr>
 <td><b>TOTAL TIME</b></td>
 <td> </td>
-<td>44 hours 13 minutes</td>
+<td>44 hours 56 minutes</td>
 </tr>
 </table>
