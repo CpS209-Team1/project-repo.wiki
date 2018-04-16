@@ -226,8 +226,13 @@
 </tr>
 <tr>
 <td>April 15, 2018</td>
-<td>Added Ranged Player Attacks</td>
+<td>Fixed Border Bugs</td>
 <td>30 Minutes</td>
+</tr>
+<tr>
+<td>April 15, 2018</td>
+<td>Added Arrow Serialization and Created Game Map</td>
+<td>4 Hours</td>
 </tr>
 <tr>
 <td></td>
@@ -237,6 +242,6 @@
 <tr>
 <td><b>TOTAL HOURS</b></td>
 <td></td>
-<td>32 Hours and 5 Minutes</td>
+<td>36 Hours and 5 Minutes</td>
 </tr>
 </table>
