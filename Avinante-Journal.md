@@ -235,6 +235,11 @@
 <td>4 Hours</td>
 </tr>
 <tr>
+<td>April 16, 2018</td>
+<td>Fixed Collision</td>
+<td>15 Minutes</td>
+</tr>
+<tr>
 <td></td>
 <td></td>
 <td></td>
@@ -242,6 +247,6 @@
 <tr>
 <td><b>TOTAL HOURS</b></td>
 <td></td>
-<td>36 Hours and 5 Minutes</td>
+<td>36 Hours and 20 Minutes</td>
 </tr>
 </table>
