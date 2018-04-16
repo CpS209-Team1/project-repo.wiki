@@ -114,7 +114,7 @@
 <td>Enemy Spawning</td>
 <td>Required</td>
 <td>Avinante</td>
-<td>In Progress (25%)</td>
+<td>Complete</td>
 </tr>
 
 <tr>
@@ -142,7 +142,7 @@
 <td>Art/Assets</td>
 <td>Required</td>
 <td>All</td>
-<td>In Progress</td>
+<td>Complete</td>
 </tr>
 
 </table>
