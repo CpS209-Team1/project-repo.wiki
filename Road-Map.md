@@ -139,7 +139,7 @@
 </tr>
 
 <tr>
-<td>Art/Assets</td>
+<td>Basic Art/Assets</td>
 <td>Required</td>
 <td>All</td>
 <td>Complete</td>
@@ -155,6 +155,13 @@
 <th>Type</th>
 <th>Developer(s)</th>
 <th>Status</th>
+</tr>
+
+<tr>
+<td>Make Stuff Pretty</td>
+<td>Optional</td>
+<td>All</td>
+<td>In Progress</td>
 </tr>
 
 <tr>
