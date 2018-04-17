@@ -171,6 +171,12 @@
 <td>In Progress</td>
 </tr>
 
+<td>Player Load Selection</td>
+<td>Optional</td>
+<td>Bruno</td>
+<td>In Progress</td>
+</tr>
+
 <tr>
 <td>Easter Eggs</td>
 <td>Optional</td>
