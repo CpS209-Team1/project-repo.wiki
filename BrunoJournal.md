@@ -79,6 +79,24 @@
 </tr>
 
 <tr>
+<td>April 14, 2018</td>
+<td>Animations and sprites</td>
+<td>2 hours</td>
+</tr>
+
+<tr>
+<td>April 15, 2018</td>
+<td>walking animation</td>
+<td>2 hours</td>
+</tr>
+
+<tr>
+<td>April 16, 2018</td>
+<td>sword attack animation and Serialization unit test</td>
+<td>4 hours</td>
+</tr>
+
+<tr>
 <th></th>
 <th></th>
 <th></th>
