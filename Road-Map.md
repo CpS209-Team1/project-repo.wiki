@@ -139,6 +139,13 @@
 </tr>
 
 <tr>
+<td>Low Frame Animations</td>
+<td>Required</td>
+<td>Bruno</td>
+<td>Complete</td>
+</tr>
+<tr>
+
 <td>Basic Art/Assets</td>
 <td>Required</td>
 <td>All</td>
