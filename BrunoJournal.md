@@ -105,7 +105,7 @@
 <tr>
 <td>TOTAL TIME</td>
 <td></td>
-<td>23 hours</td>
+<td>31 hours</td>
 </tr>
 
 </table>
