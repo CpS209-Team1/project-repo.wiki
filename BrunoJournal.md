@@ -97,6 +97,13 @@
 </tr>
 
 <tr>
+<td>April 17, 2018</td>
+<td>implementing skeleton animations</td>
+<td>3 hours</td>
+</tr>
+
+
+<tr>
 <th></th>
 <th></th>
 <th></th>
