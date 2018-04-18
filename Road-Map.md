@@ -148,7 +148,7 @@
 
 <td>Basic Art/Assets</td>
 <td>Required</td>
-<td>All</td>
+<td>Avinante, Bruno, Olson</td>
 <td>Complete</td>
 </tr>
 
@@ -167,7 +167,7 @@
 <tr>
 <td>Make Stuff Pretty</td>
 <td>Optional</td>
-<td>All</td>
+<td>Avinante, Bruno, Olson</td>
 <td>In Progress</td>
 </tr>
 
@@ -180,21 +180,21 @@
 <tr>
 <td>Easter Eggs</td>
 <td>Optional</td>
-<td>All</td>
+<td>Avinante, Bruno, Olson</td>
 <td>Not Started</td>
 </tr>
 
 <tr>
 <td>Character Customizations</td>
 <td>Optional</td>
-<td>All</td>
+<td>Avinante, Bruno, Olson</td>
 <td>Not Started</td>
 </tr>
 
 <tr>
 <td>Final Boss Round</td>
 <td>Optional</td>
-<td>All</td>
+<td>Avinante, Bruno, Olson</td>
 <td>Not Started</td>
 </tr>
 
