@@ -250,6 +250,11 @@
 <td>10 Minutes</td>
 </tr>
 <tr>
+<td>April 18, 2018</td>
+<td>Fixed Enemy Tracking</td>
+<td>1 Hour 30 Minutes</td>
+</tr>
+<tr>
 <td></td>
 <td></td>
 <td></td>
@@ -257,6 +262,6 @@
 <tr>
 <td><b>TOTAL HOURS</b></td>
 <td></td>
-<td>37 Hours and 15 Minutes</td>
+<td>38 Hours and 45 Minutes</td>
 </tr>
 </table>
