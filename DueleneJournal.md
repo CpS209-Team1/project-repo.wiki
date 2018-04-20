@@ -154,13 +154,31 @@ Initial meeting</td>
 <td>4/13/18</td>
 <td>
 Updating documentation</td>
-<td>19 minutes</td>
+<td>24 minutes</td>
 </tr>
 <tr>
 <td>4/16/18</td>
 <td>
 Testing for Beta</td>
 <td>19 minutes</td>
+</tr>
+<tr>
+<td>4/16/18</td>
+<td>
+Updating documentation</td>
+<td>15 minutes</td>
+</tr>
+<tr>
+<td>4/18/18</td>
+<td>
+Cleaning up screens</td>
+<td>59 minutes</td>
+</tr>
+<tr>
+<td>4/19/18</td>
+<td>
+Cleaning up screens and adding comments to code</td>
+<td>2 hours 3 minutes</td>
 </tr>
 <tr>
 <td> </td>
@@ -170,6 +188,6 @@ Testing for Beta</td>
 <tr>
 <td><b>TOTAL TIME</b></td>
 <td> </td>
-<td>44 hours 56 minutes</td>
+<td>48 hours 13 minutes</td>
 </tr>
 </table>
