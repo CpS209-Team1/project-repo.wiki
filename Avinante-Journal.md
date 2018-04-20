@@ -255,6 +255,11 @@
 <td>1 Hour 30 Minutes</td>
 </tr>
 <tr>
+<td>April 19, 2018</td>
+<td>Fixed High Score Screen</td>
+<td>5 Minutes</td>
+</tr>
+<tr>
 <td></td>
 <td></td>
 <td></td>
