@@ -260,6 +260,11 @@
 <td>5 Minutes</td>
 </tr>
 <tr>
+<td>April 20-21, 2018</td>
+<td>Made Screens More Dynamic and Made Enemy Sizing Dynamic</td>
+<td>1 Hour</td>
+</tr>
+<tr>
 <td></td>
 <td></td>
 <td></td>
@@ -267,6 +272,6 @@
 <tr>
 <td><b>TOTAL HOURS</b></td>
 <td></td>
-<td>38 Hours and 45 Minutes</td>
+<td>39 Hours and 45 Minutes</td>
 </tr>
 </table>
