@@ -181,6 +181,12 @@ Cleaning up screens and adding comments to code</td>
 <td>2 hours 3 minutes</td>
 </tr>
 <tr>
+<td>4/21/18</td>
+<td>
+Added comments to code</td>
+<td>1 hour 43 minutes</td>
+</tr>
+<tr>
 <td> </td>
 <td> </td>
 <td> </td>
@@ -188,6 +194,6 @@ Cleaning up screens and adding comments to code</td>
 <tr>
 <td><b>TOTAL TIME</b></td>
 <td> </td>
-<td>48 hours 13 minutes</td>
+<td>49 hours 56 minutes</td>
 </tr>
 </table>
