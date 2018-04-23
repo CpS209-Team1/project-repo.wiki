@@ -103,9 +103,15 @@
 </tr>
 
 <tr>
-<td>April 2, 2018</td>
-<td>drawing skeleton animations</td>
+<td>April 22, 2018</td>
+<td>drawing troll animations</td>
 <td>1 hour</td>
+</tr>
+
+<tr>
+<td>April 22, 2018</td>
+<td>implementing troll animations and prepping release candidate</td>
+<td>2 hour</td>
 </tr>
 
 <tr>
