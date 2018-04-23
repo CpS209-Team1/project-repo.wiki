@@ -102,6 +102,11 @@
 <td>3 hours</td>
 </tr>
 
+<tr>
+<td>April 2, 2018</td>
+<td>drawing skeleton animations</td>
+<td>1 hour</td>
+</tr>
 
 <tr>
 <th></th>
