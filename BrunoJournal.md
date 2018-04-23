@@ -123,7 +123,7 @@
 <tr>
 <td>TOTAL TIME</td>
 <td></td>
-<td>31 hours</td>
+<td>33 hours</td>
 </tr>
 
 </table>
