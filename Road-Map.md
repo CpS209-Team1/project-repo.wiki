@@ -171,31 +171,19 @@
 <td>In Progress</td>
 </tr>
 
-<td>Player Load Selection</td>
-<td>Optional</td>
-<td>Bruno</td>
-<td>In Progress</td>
-</tr>
-
 <tr>
 <td>Easter Eggs</td>
 <td>Optional</td>
 <td>Avinante, Bruno, Olson</td>
-<td>Not Started</td>
+<td>In Progress</td>
 </tr>
 
-<tr>
-<td>Character Customizations</td>
-<td>Optional</td>
-<td>Avinante, Bruno, Olson</td>
-<td>Not Started</td>
-</tr>
 
 <tr>
 <td>Final Boss Round</td>
 <td>Optional</td>
 <td>Avinante, Bruno, Olson</td>
-<td>Not Started</td>
+<td>99% Completed</td>
 </tr>
 
 </table>
