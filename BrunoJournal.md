@@ -111,7 +111,13 @@
 <tr>
 <td>April 22, 2018</td>
 <td>implementing troll animations and prepping release candidate</td>
-<td>2 hour</td>
+<td>2 hours</td>
+</tr>
+
+<tr>
+<td>April 25, 2018</td>
+<td>implementing spider sprites and bugfixing</td>
+<td>2 hours</td>
 </tr>
 
 <tr>
@@ -123,7 +129,7 @@
 <tr>
 <td>TOTAL TIME</td>
 <td></td>
-<td>33 hours</td>
+<td>35 hours</td>
 </tr>
 
 </table>
