@@ -275,6 +275,11 @@
 <td>1 Hour 30 Minutes</td>
 </tr>
 <tr>
+<td>April 25, 2018</td>
+<td>Fixed Bugs and Recorded</td>
+<td>1 Hour 15 Minutes</td>
+</tr>
+<tr>
 <td></td>
 <td></td>
 <td></td>
@@ -282,6 +287,6 @@
 <tr>
 <td><b>TOTAL HOURS</b></td>
 <td></td>
-<td>41 Hours and 45 Minutes</td>
+<td>43 Hours</td>
 </tr>
 </table>
