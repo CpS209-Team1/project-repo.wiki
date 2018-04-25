@@ -175,7 +175,7 @@
 <td>Final Boss Round</td>
 <td>Optional</td>
 <td>Avinante, Bruno, Olson</td>
-<td>=Completed</td>
+<td>Completed</td>
 </tr>
 
 </table>
