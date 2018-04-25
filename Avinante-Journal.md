@@ -270,6 +270,11 @@
 <td>1 Hour 30 Minutes</td>
 </tr>
 <tr>
+<td>April 24, 2018</td>
+<td>Fixed Bugs and Added Comments</td>
+<td>1 Hour 30 Minutes</td>
+</tr>
+<tr>
 <td></td>
 <td></td>
 <td></td>
@@ -277,6 +282,6 @@
 <tr>
 <td><b>TOTAL HOURS</b></td>
 <td></td>
-<td>30 Hours and 15 Minutes</td>
+<td>41 Hours and 45 Minutes</td>
 </tr>
 </table>
