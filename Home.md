@@ -1,3 +1,4 @@
+![Screenshot](https://github.com/CpS209-Team1/project-repo/blob/master/temp/Screen%20Shot%202018-04-25%20at%207.05.01%20PM.png)
 [Project Proposal](https://github.com/CpS209-Team1/project-repo/wiki/Project-Proposal)  
 [Game Specification](https://github.com/CpS209-Team1/project-repo/wiki/Game-Specification)  
 [Design](https://github.com/CpS209-Team1/project-repo/wiki/Design)  
