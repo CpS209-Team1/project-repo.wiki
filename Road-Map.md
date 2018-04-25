@@ -168,22 +168,14 @@
 <td>Make Stuff Pretty</td>
 <td>Optional</td>
 <td>Avinante, Bruno, Olson</td>
-<td>In Progress</td>
+<td>Completed</td>
 </tr>
-
-<tr>
-<td>Easter Eggs</td>
-<td>Optional</td>
-<td>Avinante, Bruno, Olson</td>
-<td>In Progress</td>
-</tr>
-
 
 <tr>
 <td>Final Boss Round</td>
 <td>Optional</td>
 <td>Avinante, Bruno, Olson</td>
-<td>99% Completed</td>
+<td>=Completed</td>
 </tr>
 
 </table>
