@@ -1,6 +1,6 @@
 ### Overview
 
-
+![Skeleton](https://github.com/CpS209-Team1/project-repo/blob/master/SilentKnight/SilentKnight/Assets/skeleton/skeleton_topdown_basic15.png)
 
 Skeletons are the men of the undead. They carry a club and use a melee attack.
 
