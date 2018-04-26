@@ -1,13 +1,17 @@
 ## Project Overview
 
-**Silent Knight** is a top-down, dungeon style survival game. Your goal is to fight your way through five waves of enemies and defeat the final boss at the end of each dungeon as fast as possible. You can control your character to move around the map and can attack enemies. Your health, however, is limited so you must attack and evade in order to survive. Make it through five waves of enemies and you'll be faced with the final boss. This enemy will be much more powerful and will take more effort to defeat. 
+**Silent Knight** is a top-down, dungeon style survival game. Your goal is to fight your way through five waves of enemies and defeat the final boss at the end of the dungeon as fast as possible. You can control your character to move around the map and can attack enemies. Your health, however, is limited so you must attack and evade in order to survive. Make it through five waves of enemies and you'll be faced with the final boss. This enemy will be much more powerful and will take more effort to defeat. 
 
 
 ### Characters
 
 **Knight**: The player is the protagonist in **Silent Knight**. The knight awakens in the dungeon unaware of his whereabouts. The knight then remembers that he is a man of dignity and courage. He wields a strong and powerful sword which he uses to slay his enemies.
 
-**Skeletons**: The skeletons are the antagonists in **Silent Knight**. The skeletons are the poor undead souls of those previous knights who failed to escape the dungeon alive. The skeletons make it their mission to stop the knight from escaping the dungeon since the skeletons in their previous life were unsuccessful in escaping. The skeletons attack the player with melee weapons (bones, sticks, rocks).
+**Skeletons**: The skeletons are an antagonist in **Silent Knight**. The skeletons are the poor undead souls of those previous knights who failed to escape the dungeon alive. The skeletons make it their mission to stop the knight from escaping the dungeon since the skeletons in their previous life were unsuccessful in escaping. The skeletons attack the player with melee weapons (club).
+
+**Trolls**: The trolls are an antagonist in **Silent Knight**. The trolls are the little guys in the dungeon. The trolls attack the player with melee weapons (knife).
+
+**Spider**: The spider is the main antagonist in **Silent Knight**. The spider is the final boss and will do all in her power to defend her dungeon. The trolls attack the player with melee weapons (knife).
 
 
 ### Story
@@ -22,7 +26,7 @@ You're a knight and you know no fear.
 
 ## Story Progression
 
-The game starts off with the player awakening in the dungeon. They then see a sword and suddenly skeletons start to appear. The user will have a quick tutorial and then he will be thrown into the action. 
+The game starts off with the player awakening in the dungeon. They then see a sword and suddenly skeletons and trolls start to appear. The user will have a quick tutorial and then he will be thrown into the action. 
 
 The player will play through 5 waves of enemies, each wave getting progressively harder, until the player is confronted by the final boss.
 
@@ -44,9 +48,9 @@ Once the player has defeated the final boss, the game is over and the score will
 
 ### Progression and Challenge
 
-Enemies will progressively get harder every wave. Enemies will deal 2 damage per attack. Their difficulty will be calculated by the following:  
+Enemy spawn will increase with each wave. The amount spawned will be calculated with:
 
-enemyHealth + 5 = newHealth
+10 + LevelNum * 2
 
 The payer will start off with 20 health and there is no way the player can regain health. The player will inflict 2 damage per attack. In the A level players will be able to use melee or ranged weapons.
 
@@ -56,13 +60,13 @@ The player will encounter a boss at the end of each dungeon.
 
 There will be an Easy, Normal, and Hard.
 
-Easy- Enemies have a base health of 5  
-Normal- Enemies have a base health of 10  
-Hard- Enemies have a base health of 20
+Easy- Enemies have a base health of 5 (Skeleton), 2 (Troll), 20 (Spider)
+Normal- Enemies have a base health of 10 (Skeleton), 5 (Troll), 30 (Spider)
+Hard- Enemies have a base health of 20 (Skeleton), 8 (Troll), 40 (Spider)
 
 ### Boss
 
-The boss will be a creature from the unknown depths of the earth's crust. He will have a health of 50 and will attack the player with 5 attack damage.
+The boss will be a creature from the unknown depths of the earth's crust: the spider. He will have a health of 20 (on easy) and will attack the player with 5 (on easy) attack damage.
 
 ### Saving
 
@@ -70,9 +74,9 @@ Saving is invoked when a level is completed or by the player pressing `Escape` a
 
 ### Scoring
 
-Points will be awarded per enemy defeated to a maximum of 100 completion points. If a player does not complete the dungeon (he doesn't defeat the final level), the points awarded will be the total of all enemies defeated. If a player does complete the dungeon, a multiplier will be applied based on completion time (lower times are awarded more points). Point calculation if a player completes the dungeon is as follows:
+Points will be awarded per enemy defeated to a maximum of 100 completion points. If a player does not complete the dungeon (he doesn't defeat the final level), the points awarded will be the total of all enemies defeated. If a player does complete the dungeon, a multiplier will be applied based on completion time and health (lower times are awarded more points). Point calculation if a player completes the dungeon is as follows:
 
-(1000 * (1/numberOfSeconds)) + 100 (completion) = total points
+(1000 * (1/(numberOfSeconds/health))) + 100 (completion) = total points
 
 ### Cheat Mode
 
@@ -93,7 +97,7 @@ To attack, the player will have to face the direction in which they wish to atta
 
 ### AI
 
-10 enemies will be spawned in waves on the edge of the map and they will migrate towards the player. When the enemies are within a certain distance from the player, the enemies will attack the player.
+10 enemies will be spawned in waves randomly throughout map and they will migrate towards the player. When the enemies are within a certain distance from the player, the enemies will attack the player.
 
 ### Art Style
 
@@ -103,8 +107,6 @@ Silent Knight is a pixel top down game. There will be custom made 2d pixel sprit
 
 ### Sounds
 
-* Player Walking
-* Skeleton Bones
 * Sword Swoosh
 
 
@@ -126,7 +128,6 @@ English
 
 ### Planned Implementations
 
-* Multiple Player Classes
 * has a title screen
 * has an about screen
 * has a high score screen
@@ -136,5 +137,5 @@ English
 * has a help screen explaining to the user how to play
 * player/data saving/loading
 * live action gameplay/controls
-* single enemy type
+* multiple enemy types
 * basic player attacks
