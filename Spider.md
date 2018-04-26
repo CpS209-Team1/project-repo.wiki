@@ -1,6 +1,6 @@
 ### Overview
 
-![Skeleton](https://github.com/CpS209-Team1/project-repo/blob/master/SilentKnight/SilentKnight/Assets/spider/spider_topdown_basic15.png)
+![Spider](https://github.com/CpS209-Team1/project-repo/blob/master/SilentKnight/SilentKnight/Assets/spider/spider_topdown_basic15.png)
 
 The Spider is the unknown creature from the earth's crust.
 
