@@ -1,1 +1,23 @@
-as
+### Overview
+
+
+
+Skeletons are the men of the undead. They carry a club and use a melee attack.
+
+
+### Health
+
+Skeleton health varies on difficulty.
+
+Easy- 5
+Normal- 10
+Hard- 20
+
+
+### Attack Damage
+
+Skeleton attacks varies on difficulty. Skeletons have a 1 second attack cool down.
+
+Easy- 2
+Normal- 4
+Hard- 6
