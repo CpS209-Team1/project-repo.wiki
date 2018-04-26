@@ -18,6 +18,6 @@ Hard- 5
 
 Troll attacks varies on difficulty. Trolls have a 1/2 second attack cool down. Troll's health increases by the product of the difficulty number and wave number.
 
-Easy- 2
-Normal- 5
-Hard- 8
+Easy- 2  
+Normal- 5  
+Hard- 8  
