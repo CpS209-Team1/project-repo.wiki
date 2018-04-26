@@ -7,11 +7,11 @@
 
 **Knight**: The player is the protagonist in **Silent Knight**. The knight awakens in the dungeon unaware of his whereabouts. The knight then remembers that he is a man of dignity and courage. He wields a strong and powerful sword which he uses to slay his enemies.
 
-**Skeletons**: The skeletons are an antagonist in **Silent Knight**. The skeletons are the poor undead souls of those previous knights who failed to escape the dungeon alive. The skeletons make it their mission to stop the knight from escaping the dungeon since the skeletons in their previous life were unsuccessful in escaping. The skeletons attack the player with melee weapons (club).
+[**Skeletons**](https://github.com/CpS209-Team1/project-repo/wiki/Skeleton): The skeletons are an antagonist in **Silent Knight**. The skeletons are the poor undead souls of those previous knights who failed to escape the dungeon alive. The skeletons make it their mission to stop the knight from escaping the dungeon since the skeletons in their previous life were unsuccessful in escaping. The skeletons attack the player with melee weapons (club).
 
-**Trolls**: The trolls are an antagonist in **Silent Knight**. The trolls are the little guys in the dungeon. The trolls attack the player with melee weapons (knife).
+[**Trolls**](https://github.com/CpS209-Team1/project-repo/wiki/Troll): The trolls are an antagonist in **Silent Knight**. The trolls are the little guys in the dungeon. The trolls attack the player with melee weapons (knife).
 
-**Spider**: The spider is the main antagonist in **Silent Knight**. The spider is the final boss and will do all in her power to defend her dungeon. The trolls attack the player with melee weapons (knife).
+[**Spider**](https://github.com/CpS209-Team1/project-repo/wiki/Spider): The spider is the main antagonist in **Silent Knight**. The spider is the final boss and will do all in her power to defend her dungeon. The trolls attack the player with melee weapons (knife).
 
 
 ### Story
