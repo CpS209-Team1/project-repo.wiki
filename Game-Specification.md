@@ -60,9 +60,11 @@ The player will encounter a boss at the end of each dungeon.
 
 There will be an Easy, Normal, and Hard.
 
-Easy- Enemies have a base health of 5 (Skeleton), 2 (Troll), 20 (Spider)
-Normal- Enemies have a base health of 10 (Skeleton), 5 (Troll), 30 (Spider)
-Hard- Enemies have a base health of 20 (Skeleton), 8 (Troll), 40 (Spider)
+Easy- Enemies have a base health of 5 (Skeleton), 2 (Troll), 20 (Spider)  
+Normal- Enemies have a base health of 10 (Skeleton), 5 (Troll), 30 (Spider)  
+Hard- Enemies have a base health of 20 (Skeleton), 8 (Troll), 40 (Spider)  
+
+Health increases by the product of the wave number multiplied by the difficulty number (Easy 1, Normal 2, Hard 3).
 
 ### Boss
 
