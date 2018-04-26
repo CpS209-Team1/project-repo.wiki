@@ -9,9 +9,9 @@ Trolls are the nuisance of the dungeon. They carry a knife and use a melee attac
 
 Troll health varies on difficulty.
 
-Easy- 1
-Normal- 3
-Hard- 5
+Easy- 1  
+Normal- 3  
+Hard- 5  
 
 
 ### Attack Damage
