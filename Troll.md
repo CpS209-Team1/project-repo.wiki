@@ -1,6 +1,6 @@
 ### Overview
 
-![Skeleton](https://github.com/CpS209-Team1/project-repo/blob/master/SilentKnight/SilentKnight/Assets/troll/troll_topdown_basic15.png)
+![Troll](https://github.com/CpS209-Team1/project-repo/blob/master/SilentKnight/SilentKnight/Assets/troll/troll_topdown_basic15.png)
 
 Trolls are the nuisance of the dungeon. They carry a knife and use a melee attack.
 
