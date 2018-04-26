@@ -16,8 +16,8 @@ Hard- 20
 
 ### Attack Damage
 
-Skeleton attacks varies on difficulty. Skeletons have a 1 second attack cool down.
+Skeleton attacks varies on difficulty. Skeletons have a 1 second attack cool down. Skeleton's health increases by the product of the difficulty number and wave number.
 
-Easy- 2
-Normal- 4
-Hard- 6
+Easy- 2  
+Normal- 4  
+Hard- 6  
