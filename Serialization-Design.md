@@ -19,3 +19,19 @@
 * * * * Health: 5
 * * * * Location: 34,6  
 
+# Player
+* Health - player's last saved health
+* Location - player's last saved location coordinate
+* PlayerScore - player's last saved score
+* HealthLevel - player's last saved health level (determines player's max health)
+# World
+## Attributes
+* Border - last saved canvas size
+* Difficulty - selected difficulty level
+* CheatMode - saved cheat mode switch
+* LevelCount - last saved level number
+* Time - last saved game timer
+## Entities
+* Image - entity's enemy type
+* Health - entity's last saved health
+* Location - entity's last saved location coordination
